@@ -2588,3 +2588,52 @@ a.card.gw-card {
   cursor: zoom-in;
   background: var(--gw-cream);
 }
+
+
+/* ===== fixes 2026-11-26: hero logo keeps its proportions; post navigation buttons wrap on phones ===== */
+.gw-hero__logo {
+	height: auto;
+}
+
+nav[aria-label="Post navigation"] .btn {
+	white-space: normal;
+	text-align: left;
+	line-height: 1.35;
+	max-width: 100%;
+}
+
+/* Home hero fits a phone screen: the grid item may shrink, the title plate may wrap, the tag stays inside the edge */
+.gw-hero__inner {
+	min-width: 0;
+}
+
+@media (max-width: 575.98px) {
+	.gw-hero h1 .gw-plate {
+		white-space: normal;
+	}
+
+	.gw-hero__tag {
+		right: 12px;
+		font-size: 11px;
+	}
+}
+
+/* Long unbroken words (web addresses, hashtags) wrap instead of pushing the page sideways */
+main h1, main h2, main h3, main h4, main p, main li {
+	overflow-wrap: anywhere;
+}
+
+/* Film, Laurels, Press and Contact: side-by-side blocks stack on phones */
+@media (max-width: 575.98px) {
+	.gw-s24, .gw-s45, .gw-s70, .gw-s94 {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.gw-s24 > *, .gw-s45 > *, .gw-s70 > *, .gw-s94 > * {
+		min-width: 0;
+	}
+
+	.gw-s46 {
+		font-size: 88px;
+	}
+}

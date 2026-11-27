@@ -123,3 +123,39 @@ document.addEventListener('DOMContentLoaded', function () {
       })
       .catch(function () { btn.disabled = false; note.textContent = 'Something went wrong. Please try again or use the contact page.'; });
   });});
+
+/* Hero video: browsers with no built-in HLS support (Firefox, some Chrome builds) fetch hls.js on demand. */
+(function () {
+  var v = document.getElementById('gwHeroVideo');
+  if (!v || v.dataset.gwHls) return;
+  var s = v.querySelector('source[type="application/x-mpegURL"]');
+  if (!s || v.canPlayType('application/vnd.apple.mpegurl')) return;
+  v.dataset.gwHls = 'pending';
+  function mp4() {
+    v.dataset.gwHls = 'mp4';
+    v.src = s.getAttribute('src').replace('/manifest/video.m3u8', '/downloads/default.mp4');
+    v.load();
+    var p = v.play();
+    if (p) p.catch(function () {});
+  }
+  function attach() {
+    if (!window.Hls || !window.Hls.isSupported()) { mp4(); return; }
+    var hls = new window.Hls();
+    hls.loadSource(s.getAttribute('src'));
+    hls.attachMedia(v);
+    hls.on(window.Hls.Events.MANIFEST_PARSED, function () {
+      v.dataset.gwHls = 'ready';
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      v.muted = true;
+      var p = v.play();
+      if (p) p.catch(function () {});
+    });
+    hls.on(window.Hls.Events.ERROR, function (e, data) { if (data.fatal) { hls.destroy(); mp4(); } });
+  }
+  if (window.Hls) { attach(); return; }
+  var sc = document.createElement('script');
+  sc.src = 'https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js';
+  sc.onload = attach;
+  sc.onerror = mp4;
+  document.head.appendChild(sc);
+})();
