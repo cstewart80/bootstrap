@@ -16,6 +16,68 @@ document.addEventListener('DOMContentLoaded', function () {
     im.src = t.getAttribute('data-full') || th.getAttribute('src');
     im.alt = t.getAttribute('data-alt') || th.getAttribute('alt') || '';
   });
+  // Site player: builds Golden Wings controls for [data-gw-player] and any <video controls>
+  var GW_ICON = {
+    play: '<svg class="gw-i-play" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 1l11 7-11 7z"/></svg>',
+    pause: '<svg class="gw-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 1h4v14H2zM10 1h4v14h-4z"/></svg>',
+    sound: '<svg class="gw-i-sound" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 5h3l4-4v14l-4-4H1zM10 4h2v8h-2zM13 2h2v12h-2z"/></svg>',
+    muted: '<svg class="gw-i-muted" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 5h3l4-4v14l-4-4H1zM10 6l1-1 2 2 2-2 1 1-2 2 2 2-1 1-2-2-2 2-1-1 2-2z"/></svg>',
+    full: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 1h5v2H3v3H1zM10 1h5v5h-2V3h-3zM1 10h2v3h3v2H1zM13 10h2v5h-5v-2h3z"/></svg>'
+  };
+  function gwClock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  function gwPlayer(v) {
+    if (v.closest('.gw-player__stage') || v.hasAttribute('autoplay')) return;
+    var box = v.closest('.gw-player');
+    if (!box) { box = document.createElement('div'); box.className = 'gw-player'; v.parentNode.insertBefore(box, v); box.appendChild(v); }
+    var src = v.currentSrc || v.getAttribute('src') || '';
+    if (/\.m3u8(\?|$)/.test(src) && !v.canPlayType('application/vnd.apple.mpegurl') && box.getAttribute('data-gw-iframe')) {
+      var f = document.createElement('iframe');
+      f.src = box.getAttribute('data-gw-iframe'); f.title = v.getAttribute('aria-label') || 'Video';
+      f.allow = 'accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+      box.replaceChild(f, v); return;
+    }
+    var label = v.getAttribute('aria-label') || 'video';
+    v.removeAttribute('controls'); v.setAttribute('playsinline', '');
+    var stage = document.createElement('div'); stage.className = 'gw-player__stage';
+    box.insertBefore(stage, v); stage.appendChild(v);
+    var big = document.createElement('button'); big.type = 'button'; big.className = 'gw-player__big';
+    big.setAttribute('aria-label', 'Play ' + label); big.innerHTML = GW_ICON.play; stage.appendChild(big);
+    var bar = document.createElement('div'); bar.className = 'gw-player__bar';
+    bar.innerHTML = '<button type="button" class="gw-player__btn" data-a="play" aria-label="Play">' + GW_ICON.play + GW_ICON.pause + '</button>' +
+      '<span class="gw-player__time" aria-live="off">0:00 / 0:00</span>' +
+      '<div class="gw-player__track"><input class="gw-player__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek"><div class="gw-player__fill"></div></div>' +
+      '<button type="button" class="gw-player__btn" data-a="mute" aria-label="Mute">' + GW_ICON.sound + GW_ICON.muted + '</button>' +
+      '<button type="button" class="gw-player__btn" data-a="full" aria-label="Full screen">' + GW_ICON.full + '</button>';
+    box.appendChild(bar);
+    var playBtn = bar.querySelector('[data-a=play]'), muteBtn = bar.querySelector('[data-a=mute]'), fullBtn = bar.querySelector('[data-a=full]');
+    var time = bar.querySelector('.gw-player__time'), seek = bar.querySelector('.gw-player__seek'), fill = bar.querySelector('.gw-player__fill');
+    function toggle() { if (v.paused || v.ended) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); }
+    function paint() {
+      var d = isFinite(v.duration) ? v.duration : 0, t = v.currentTime || 0;
+      time.textContent = gwClock(t) + ' / ' + gwClock(d);
+      fill.style.width = (d ? (t / d) * 100 : 0) + '%';
+      if (document.activeElement !== seek) seek.value = d ? Math.round((t / d) * 1000) : 0;
+    }
+    function state() {
+      var on = !v.paused && !v.ended;
+      box.classList.toggle('is-playing', on); box.classList.toggle('is-muted', v.muted);
+      playBtn.setAttribute('aria-label', on ? 'Pause' : 'Play'); muteBtn.setAttribute('aria-label', v.muted ? 'Unmute' : 'Mute');
+    }
+    big.addEventListener('click', function (e) { e.stopPropagation(); toggle(); });
+    stage.addEventListener('click', toggle);
+    playBtn.addEventListener('click', toggle);
+    muteBtn.addEventListener('click', function () { v.muted = !v.muted; state(); });
+    fullBtn.addEventListener('click', function () {
+      if (document.fullscreenElement) document.exitFullscreen();
+      else if (box.requestFullscreen) box.requestFullscreen();
+      else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+    });
+    seek.addEventListener('input', function () { if (isFinite(v.duration)) { v.currentTime = (seek.value / 1000) * v.duration; paint(); } });
+    ['play', 'pause', 'ended', 'volumechange'].forEach(function (n) { v.addEventListener(n, state); });
+    ['timeupdate', 'durationchange', 'loadedmetadata', 'seeked'].forEach(function (n) { v.addEventListener(n, paint); });
+    state(); paint();
+  }
+  document.querySelectorAll('[data-gw-player] video, video[controls]').forEach(gwPlayer);
   // Hero video: play / pause
   document.querySelectorAll('[data-gw-video-toggle]').forEach(function (btn) {
     var v = document.getElementById(btn.getAttribute('data-gw-video-toggle'));
