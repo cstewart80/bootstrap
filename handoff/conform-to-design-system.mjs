@@ -21,7 +21,10 @@ function update(path, transform) {
 // and one sheet per font family. The site links exactly two: fonts.css, then golden-wings.css. Rebuild those two
 // from the export, in the order Bootstrap Studio loads them, so the design stays the single source of the styles.
 const cssDir = new URL('assets/css/', site);
-const DESIGN_SHEETS = ['golden-wings-2.css', 'styles-1.css', 'styles-2.css'];
+const DESIGN_NAMES = ['golden-wings-2.css', 'styles-1.css', 'styles-2.css'];
+// Join them in the order the exported pages link them, which is the order Bootstrap Studio loads them.
+const linked = (() => { for (const n of readdirSync(site)) { if (!n.endsWith('.html')) continue; const found = [...readFileSync(new URL(encodeURIComponent(n), site), 'utf8').matchAll(/<link\b[^>]*href="[^"]*\/(golden-wings-2|styles-1|styles-2)\.css/g)].map(m => m[1] + '.css'); if (found.length === DESIGN_NAMES.length) return found; } return null; })();
+const DESIGN_SHEETS = linked || ['styles-1.css', 'styles-2.css', 'golden-wings-2.css'];
 const KEEP = new Set(['fonts.css', 'golden-wings.css', 'styles.css', ...DESIGN_SHEETS]);
 if (existsSync(cssDir) && DESIGN_SHEETS.every(n => existsSync(new URL(n, cssDir)))) {
   const merged = DESIGN_SHEETS.map(n => `/* ===== from ${n} ===== */\n${readFileSync(new URL(n, cssDir), 'utf8').trim()}\n`).join('\n');

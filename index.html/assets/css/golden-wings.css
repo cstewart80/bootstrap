@@ -2612,7 +2612,7 @@ nav[aria-label="Post navigation"] .btn {
 		white-space: normal;
 	}
 
-	.gw-hero__tag {
+	.gw-hero .gw-hero__tag {
 		right: 12px;
 		font-size: 11px;
 	}
