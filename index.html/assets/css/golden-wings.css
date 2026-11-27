@@ -2637,3 +2637,21 @@ main h1, main h2, main h3, main h4, main p, main li {
 		font-size: 88px;
 	}
 }
+
+/* Footer: social profile links */
+.gw-footer__social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 20px;
+	flex-basis: 100%;
+	justify-content: center;
+	font-family: var(--font-typewriter);
+	font-size: 13px;
+}
+
+.gw-footer__social a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: var(--gw-gold);
+	text-underline-offset: 3px;
+}
