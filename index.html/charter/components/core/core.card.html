@@ -1,0 +1,19 @@
+<!-- @dsCard group="Components" viewport="700x260" name="Core — buttons, badges, tags" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:20px;background:var(--void)}.r{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.c{display:flex;flex-direction:column;gap:16px}.l{font:11px var(--font-mono);color:var(--fg-3);letter-spacing:.1em;text-transform:uppercase;width:90px}</style></head><body><div id="root"></div>
+<script type="text/babel">
+const NS=window.GWIGLDesignSystem_36ae90;const {useState}=React;
+const {Button,IconButton,Badge,Tag,Icon}=NS;
+function Demo(){const [sel,setSel]=useState(['Storyteller']);const t=x=>setSel(s=>s.includes(x)?s.filter(y=>y!==x):[...s,x]);
+return <div className="c">
+<div className="r"><Button icon="sparkles">Join the League</Button><Button variant="secondary">Read the Charter</Button><Button variant="glass" iconRight="arrow-right">Enter</Button><Button variant="gold">Ratify</Button><Button variant="ghost">Cancel</Button></div>
+<div className="r"><Button size="sm">Small</Button><Button size="lg">Large</Button><Button disabled>Disabled</Button><IconButton icon="share-2" label="Share"/><IconButton icon="star" label="Star" variant="solid"/><IconButton icon="x" label="Close" variant="ghost"/></div>
+<div className="r"><Badge tone="gold">Founder</Badge><Badge>Winger</Badge><Badge tone="blue">v1.0</Badge><Badge tone="success" dot>Active</Badge><Badge tone="danger">Negativity</Badge><Badge tone="neutral">Draft</Badge></div>
+<div className="r">{['Storyteller','Dreamer','Creator'].map(x=><Tag key={x} selected={sel.includes(x)} onClick={()=>t(x)}>{x}</Tag>)}<Tag onRemove={()=>{}}>Future era</Tag><span style={{color:'var(--neon-magenta-soft)',display:'flex',gap:10}}><Icon name="sparkles"/><Icon name="rocket"/><Icon name="feather"/><Icon name="star"/></span></div>
+</div>}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

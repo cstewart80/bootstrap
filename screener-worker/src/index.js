@@ -1,6 +1,8 @@
 import { EmailMessage } from "cloudflare:email";
 import { createMimeMessage } from "mimetext";
 
+export { MyWorkflow } from "./workflow.ts";
+
 const MAX = { name: 120, outlet: 160, email: 254 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

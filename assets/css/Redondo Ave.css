@@ -1,0 +1,15 @@
+@font-face {
+	font-family: 'Redondo Ave';
+	src: url(../../assets/fonts/Redondo%20Ave-5f14bdf86aeb129cfc293d01e2b6d122.ttf) format('truetype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Redondo Ave';
+	src: url(../../assets/fonts/Redondo%20Ave-a11fdd35fde95b584621ada90493abc2.ttf) format('truetype');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}

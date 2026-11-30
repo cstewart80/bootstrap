@@ -1,0 +1,18 @@
+<!-- @dsCard group="Components" viewport="700x330" name="Forms — inputs & toggles" -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>body{margin:0;padding:20px;background:var(--void)}.r{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.c{display:flex;flex-direction:column;gap:16px}.l{font:11px var(--font-mono);color:var(--fg-3);letter-spacing:.1em;text-transform:uppercase;width:90px}</style></head><body><div id="root"></div>
+<script type="text/babel">
+const NS=window.GWIGLDesignSystem_36ae90;const {useState}=React;
+const {Input,Select,Checkbox,Radio,Switch}=NS;
+function Demo(){const [a,setA]=useState(true);const [b,setB]=useState(false);const [era,setEra]=useState('present');const [on,setOn]=useState(true);
+return <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:20}}>
+<div className="c"><Input label="Being name" placeholder="e.g. Nova of Andromeda" hint="Any era, any dimension."/><Input label="Galaxy" defaultValue="Milky Wa" error="Every galaxy deserves a full name."/><Select label="Origin era" value="Present moment" options={['Distant past','Present moment','Future yet to be written']}/></div>
+<div className="c" style={{paddingTop:22}}><Checkbox checked={a} onChange={setA} label="Create without limits."/><Checkbox checked={b} onChange={setB} label="Support fellow Wingers."/>
+<div className="r" style={{gap:18}}>{[['past','Past'],['present','Present'],['future','Future']].map(([v,l])=><Radio key={v} name="era" value={v} checked={era===v} onChange={setEra} label={l}/>)}</div>
+<Switch checked={on} onChange={setOn} label="Full-powered Slayton energy"/><Switch disabled label="Disabled"/></div></div>}
+ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+</script></body></html>

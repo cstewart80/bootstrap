@@ -1,0 +1,23 @@
+:root{
+/* Void + cosmos (backgrounds sampled from logo nebula) */
+--void:#000000;--cosmos-950:#0A0220;--cosmos-900:#120A2E;--cosmos-800:#1C1242;--cosmos-700:#2A1F5C;--cosmos-600:#3A2E70;--cosmos-500:#5A4C96;
+/* Neon (logo outline + glass shoe) */
+--neon-magenta:#F03CF0;--neon-magenta-soft:#F0B0F0;--neon-orchid:#B23CE6;--neon-violet:#7B16C2;--electric-blue:#2A1BFF;--royal-blue:#1A12B8;--deep-indigo:#101090;
+/* Star + gold */
+--starlight:#FFF4D6;--league-gold:#F5C518;--league-gold-deep:#C99A00;
+/* Pride stripe (charter rule) */
+--pride-red:#E40303;--pride-orange:#FF8C00;--pride-yellow:#FFED00;--pride-green:#008026;--pride-blue:#24408E;--pride-violet:#732982;
+/* Signal (charter mono footer) */
+--signal-cyan:#7FB2E5;
+/* Text */
+--fg-1:#FFFFFF;--fg-2:#D6CFF0;--fg-3:#9C93C2;--fg-gold:var(--league-gold);--fg-on-neon:#0A0220;
+/* Semantic */
+--success:#3BD16F;--warning:var(--league-gold);--danger:#FF4D6D;--info:var(--signal-cyan);
+/* Semantic aliases */
+--surface-page:var(--void);--surface-cosmic:var(--cosmos-950);--surface-card:var(--cosmos-900);--surface-raised:var(--cosmos-800);--surface-input:#0E0626;--surface-overlay:rgba(4,0,16,.72);
+--border-subtle:var(--cosmos-700);--border-strong:var(--cosmos-600);--border-neon:var(--neon-magenta);
+--text-body:var(--fg-2);--text-heading:var(--fg-1);--text-muted:var(--fg-3);--text-charter-heading:var(--league-gold);--text-meta:var(--signal-cyan);
+--action-primary:var(--neon-magenta);--action-primary-hover:#FF5CFF;--action-secondary:var(--electric-blue);
+--link:var(--neon-magenta-soft);--link-hover:var(--fg-1);
+--focus-ring:var(--neon-magenta-soft);
+}
