@@ -4,6 +4,13 @@
 	"main": "src/index.js",
 	"compatibility_date": "2026-11-10",
 	"observability": { "enabled": true },
+	"workflows": [
+		{
+			"name": "my-workflow",
+			"binding": "MY_WORKFLOW",
+			"class_name": "MyWorkflow"
+		}
+	],
 	// Add a custom domain later, e.g.:
 	// "routes": [{ "pattern": "forms.golden-wings-robyn.com", "custom_domain": true }],
 	"send_email": [{ "name": "SCREENER_EMAIL" }],

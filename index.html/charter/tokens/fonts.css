@@ -1,0 +1,9 @@
+@import url('https://use.typekit.net/ajf1kmo.css');
+/* Primary: Adobe Fonts kit ajf1kmo (above). Below: self-hosted Google fallbacks, used only if the kit fails to load. */
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/Archivo-400.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/Archivo-500.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/Archivo-700.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/Archivo-800.woff2') format('woff2');}
+@font-face{font-family:'Audiowide';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/Audiowide-400.woff2') format('woff2');}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/CourierPrime-400.woff2') format('woff2');}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/CourierPrime-700.woff2') format('woff2');}

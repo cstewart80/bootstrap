@@ -11,5 +11,25 @@
 ILT-*/
 typekit-api-examples/
 
+# Local development state and generated archives
+node_modules/
+/.venv/
+/.wrangler/
+/backups/
+/collections/cf_test.py
+/collections/golden-wings/
+/collections/golden-wings-full/
+/collections/my-app/
+/index.html.pre-export/
+/site-archive-raw/
+/stream-downloads/
+/_retired/
+/filled-copy/
+/.design-steward/
+/.claude/settings.local.json
+/.claude/worktrees/
+/avif-log-*.txt
+/index.html.tmp
+
 *.mp4
 *.pdf

@@ -1,0 +1,11 @@
+<!doctype html><html><body style="margin:0;background:#333"><div id="o"></div><pre id="log" style="color:#fff"></pre>
+<script type="module">
+import * as pdfjs from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.min.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.worker.min.mjs';
+const doc=await pdfjs.getDocument('../uploads/golden_wingers_league_charter.pdf').promise;
+const fonts=new Set();
+for(let i=1;i<=doc.numPages;i++){const p=await doc.getPage(i);const v=p.getViewport({scale:0.9});const c=document.createElement('canvas');c.width=v.width;c.height=v.height;document.getElementById('o').appendChild(c);await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;
+const tc=await p.getTextContent();Object.values(tc.styles).forEach(s=>fonts.add(s.fontFamily));
+await p.getOperatorList();for(const k of p.commonObjs._objs?Object.keys(p.commonObjs._objs):[])fonts.add(k);}
+document.getElementById('log').textContent=[...fonts].join('\n');window.done=1;
+</script></body></html>

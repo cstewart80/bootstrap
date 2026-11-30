@@ -1,0 +1,21 @@
+:root{
+--font-display:'ethnocentric','Audiowide',system-ui,sans-serif; /* wordmark / display */
+--font-heading:'transducer-extended','Archivo',sans-serif;
+--font-sans:'transducer','Archivo','Helvetica Neue',Helvetica,sans-serif;
+--font-condensed:'transducer-condensed','Archivo',sans-serif; /* labels, nav, tight UI */
+--font-mono:'ff-typestar-ocr-web-pro','Courier Prime','Courier New',monospace; /* meta, codes */
+--font-typewriter:'ff-typestar-black-web','Courier Prime',monospace; /* charter header/footer */
+--font-accent:'elevon','ethnocentric',sans-serif; /* single-word stamps, 700 only */
+--font-shadow:'forgotten-futurist-shadow','ethnocentric',sans-serif; /* poster titles, 40px+ only */
+--text-xs:12px;--text-sm:14px;--text-base:16px;--text-md:18px;--text-lg:22px;--text-xl:28px;--text-2xl:36px;--text-3xl:48px;--text-4xl:64px;--text-5xl:88px;
+--weight-regular:400;--weight-medium:400;--weight-bold:600;--weight-black:600; /* Transducer ships 400/600 */
+--leading-tight:1.1;--leading-snug:1.25;--leading-body:1.55;
+--tracking-meta:.14em;--tracking-caps:.04em;--tracking-display:.02em;
+/* Roles */
+--type-display:400 var(--text-4xl)/var(--leading-tight) var(--font-display);
+--type-charter-h1:600 var(--text-2xl)/var(--leading-snug) var(--font-heading);
+--type-h2:600 var(--text-xl)/var(--leading-snug) var(--font-heading);
+--type-h3:600 var(--text-lg)/var(--leading-snug) var(--font-sans);
+--type-body:400 var(--text-base)/var(--leading-body) var(--font-sans);
+--type-meta:400 var(--text-xs)/1.4 var(--font-mono);
+}
