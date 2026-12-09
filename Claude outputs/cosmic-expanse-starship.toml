@@ -1,0 +1,152 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Cosmic Expanse: colors taken from cosmic-expanse-design-system.html
+scan_timeout = 500
+
+format = """
+[](sun_gold)\
+$os\
+$username\
+[](fg:sun_gold bg:spectrum_orange)\
+$directory\
+[](fg:spectrum_orange bg:nova_pink)\
+$git_branch\
+$git_status\
+[](fg:nova_pink bg:star_blue)\
+$c\
+$rust\
+$golang\
+$nodejs\
+$php\
+$java\
+$kotlin\
+$haskell\
+$python\
+[](fg:star_blue bg:spectrum_purple)\
+$docker_context\
+$conda\
+[](fg:spectrum_purple bg:deep_indigo)\
+$time\
+[ ](fg:deep_indigo)\
+$line_break$character"""
+
+palette = 'cosmic_expanse'
+
+[palettes.cosmic_expanse]
+space_black = '#000000'
+surface = '#0B0B0D'
+starlight_white = '#FFFFFF'
+sun_gold = '#FDC807'
+sun_shade = '#EFAA04'
+nova_pink = '#E7519E'
+star_blue = '#64A7C9'
+deep_indigo = '#0F277D'
+spectrum_red = '#D80716'
+spectrum_orange = '#FA5F06'
+spectrum_yellow = '#FDC807'
+spectrum_green = '#018931'
+spectrum_blue = '#0049AB'
+spectrum_purple = '#60237F'
+
+[os]
+disabled = false
+style = "bg:sun_gold fg:space_black"
+
+[os.symbols]
+Windows = "󰍲"
+Linux = "󰌽"
+Macos = "󰀵"
+
+[username]
+show_always = true
+style_user = "bg:sun_gold fg:space_black"
+style_root = "bg:sun_gold fg:space_black"
+format = '[ $user ]($style)'
+
+[directory]
+style = "fg:space_black bg:spectrum_orange"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_branch]
+symbol = ""
+style = "bg:nova_pink"
+format = '[[ $symbol $branch ](fg:space_black bg:nova_pink)]($style)'
+
+[git_status]
+style = "bg:nova_pink"
+format = '[[($all_status$ahead_behind )](fg:space_black bg:nova_pink)]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[c]
+symbol = " "
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[php]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[java]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[kotlin]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[haskell]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[python]
+symbol = ""
+style = "bg:star_blue"
+format = '[[ $symbol( $version) ](fg:space_black bg:star_blue)]($style)'
+
+[docker_context]
+symbol = ""
+style = "bg:spectrum_purple"
+format = '[[ $symbol( $context) ](fg:starlight_white bg:spectrum_purple)]($style)'
+
+[conda]
+symbol = " "
+style = "bg:spectrum_purple"
+format = '[[ $symbol( $environment) ](fg:starlight_white bg:spectrum_purple)]($style)'
+
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:deep_indigo"
+format = '[[ 󰥔 $time ](fg:starlight_white bg:deep_indigo)]($style)'
+
+[line_break]
+disabled = false
+
+[character]
+disabled = false
+success_symbol = '[](bold fg:sun_gold)'
+error_symbol = '[](bold fg:spectrum_red)'
+vimcmd_symbol = '[](bold fg:star_blue)'
+vimcmd_replace_one_symbol = '[](bold fg:nova_pink)'
+vimcmd_replace_symbol = '[](bold fg:nova_pink)'
+vimcmd_visual_symbol = '[](bold fg:sun_shade)'
