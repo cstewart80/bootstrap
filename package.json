@@ -12,12 +12,18 @@
     "redirects": "node handoff/make-redirects.mjs",
     "fonts": "node handoff/strip-typekit.mjs",
     "fonts:dry": "node handoff/strip-typekit.mjs --dry-run",
-    "handoff": "npm run images:dry && npm run links:dry"
+    "handoff": "npm run images:dry && npm run links:dry",
+    "build:production": "node handoff/prepare-production.mjs",
+    "check:production": "npm run build:production && wrangler deploy --config wrangler.production.toml --dry-run",
+    "deploy:production": "npm run build:production && wrangler deploy --config wrangler.production.toml"
   },
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
     "warcio": "^2.4.12"
+  },
+  "devDependencies": {
+    "wrangler": "4.172.1"
   }
 }

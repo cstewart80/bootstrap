@@ -2,6 +2,43 @@
 
 Bootstrap 5.3 pages with the Golden Wings design system on top.
 
+## Current production deployment
+
+Production uses the current Bootstrap Studio export at the repository root: the HTML files and `assets/`. It is deployed to `golden-wings-robyn.com` and `www.golden-wings-robyn.com` using `wrangler.production.toml`. The existing `wrangler.toml` still describes the separate development deployment.
+
+```sh
+npm run check:production
+npm run deploy:production
+```
+
+The production preparation script creates `.wrangler/production-assets/`, restores Journey videos and poster images from the existing local export backups, preserves historical page redirects, and fixes exported asset references and duplicate Bootstrap loading. It leaves the Bootstrap Studio source and original export files untouched. These commands use the pinned project-local Wrangler version.
+
+The package also generates `sitemap.xml` from its indexable pages and `robots.txt` with the sitemap address. Canonical and Open Graph URLs use the live site's final HTTPS, non-www, extensionless addresses. Error pages and pages already marked `noindex` are omitted from the sitemap. Changes happen in the deployment package; Bootstrap Studio remains the source for page content and design.
+
+## Google Search Console automation
+
+Use Google's own Search Console REST API through the dependency-free Python helper:
+
+```powershell
+python handoff/search_console.py status
+python handoff/search_console.py audit
+python handoff/search_console.py performance
+```
+
+`status` discovers the verified Golden Wings property and reads its submitted sitemaps. `audit` inspects the URLs in `.wrangler/production-assets/sitemap.xml` and saves Google's indexed-page status, selected canonical URLs, and last crawl times to `.wrangler/search-console/inspections.csv` and `inspections.json`. `performance` saves the latest requested 28-day page/query report; use `--start-date YYYY-MM-DD --end-date YYYY-MM-DD` for a specific period. All reports stay in the git-ignored `.wrangler/search-console/` directory. These results describe Google's stored index; URL inspection is not a live crawl or an indexing request.
+
+Provide an OAuth access token through the `GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN` environment variable (Windows User scope is also supported), `--token-file <local-file>`, or `--credentials <authorized-user-json>`. Never put the token itself in command arguments or source files. Refresh credentials must include `client_id`, `client_secret`, and `refresh_token`. Existing Google Cloud application-default credentials are tried only as a fallback; `cloud-platform` permission and API keys alone do not grant Search Console access. The helper requires `webmasters.readonly` for reports or `webmasters` to submit the sitemap.
+
+After the updated sitemap has actually been deployed, this command submits its existing public URL:
+
+```powershell
+python handoff/search_console.py submit
+```
+
+Submission does not guarantee crawling or indexing. The helper does not delete existing properties or sitemaps. API documentation: [Search Console reference](https://developers.google.com/webmaster-tools/v1/api_reference_index), [authorization](https://developers.google.com/webmaster-tools/v1/how-tos/authorizing), and [URL inspection](https://developers.google.com/webmaster-tools/v1/urlInspection.index/inspect).
+
+Migration backups are in `backups/production-migration-20261208/`, including the previous Worker script, deployment metadata, and routing configuration. The two old main-domain wildcard routes to `golden-wings-robyn-home` were removed so the production Worker's custom domains receive requests directly. The older import instructions below refer to the prior, unminified `index.html/` export layout.
+
 ## Import into Bootstrap Studio
 1. New design → Blank (Bootstrap 5).
 2. File → Import → **Website**, and pick this folder. Or drag the folder into the Design panel.
