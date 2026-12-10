@@ -13,6 +13,8 @@ npm run deploy:production
 
 The production preparation script creates `.wrangler/production-assets/`, restores Journey videos and poster images from the existing local export backups, preserves historical page redirects, and fixes exported asset references and duplicate Bootstrap loading. It leaves the Bootstrap Studio source and original export files untouched. These commands use the pinned project-local Wrangler version.
 
+The root `robots.txt` is intentionally permissive (`User-agent: *`, `Allow: /`); production preparation preserves those rules and refreshes its sitemap URL. `home.html` remains available as a compatibility copy of the homepage with the root URL as its canonical, but is excluded from the sitemap.
+
 The package also generates `sitemap.xml` from its indexable pages and `robots.txt` with the sitemap address. Canonical and Open Graph URLs use the live site's final HTTPS, non-www, extensionless addresses. Error pages and pages already marked `noindex` are omitted from the sitemap. Changes happen in the deployment package; Bootstrap Studio remains the source for page content and design.
 
 ## Google Search Console automation
@@ -20,10 +22,20 @@ The package also generates `sitemap.xml` from its indexable pages and `robots.tx
 Use Google's own Search Console REST API through the dependency-free Python helper:
 
 ```powershell
-python handoff/search_console.py status
-python handoff/search_console.py audit
-python handoff/search_console.py performance
+uv run --no-project python handoff/search_console.py
 ```
+
+The default `run` command does the complete workflow: refresh the saved login, find the verified property, download the live sitemap, register it if missing, check every live sitemap URL, retrieve page/query performance, and write `.wrangler/search-console/report.md` plus JSON and CSV details. It reuses successful URL inspections from the previous hour when resuming an interrupted run. It uses the live sitemap rather than an unpublished local export. No secrets are printed.
+
+Each run also checks the actual HTTP response, final destination, canonical, robots directives, page title, and incoming links from other sitemap pages. The report gives per-page actions and direct Google inspection links, separating site edits from pages ready for Google's next crawl. `actions.json` contains the same evidence and instructions in structured form.
+
+To perform Search Console cleanup and generate that action report in one command:
+
+```powershell
+uv run --no-project python handoff/search_console.py repair
+```
+
+`repair` resubmits the published sitemap and removes only the three known obsolete registrations (`sitemap-0.xml`, HTTPS www sitemap, and HTTP www sitemap). It saves their previous records before removal and verifies the remaining registrations. It does not delete pages or remove URLs from Google's index. The receipt is `.wrangler/search-console/repair-receipt.json`. Page titles and visible links remain authored in Bootstrap Studio; the report names the affected page and required edit.
 
 `status` discovers the verified Golden Wings property and reads its submitted sitemaps. `audit` inspects the URLs in `.wrangler/production-assets/sitemap.xml` and saves Google's indexed-page status, selected canonical URLs, and last crawl times to `.wrangler/search-console/inspections.csv` and `inspections.json`. `performance` saves the latest requested 28-day page/query report; use `--start-date YYYY-MM-DD --end-date YYYY-MM-DD` for a specific period. All reports stay in the git-ignored `.wrangler/search-console/` directory. These results describe Google's stored index; URL inspection is not a live crawl or an indexing request.
 

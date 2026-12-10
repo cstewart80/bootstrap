@@ -6,16 +6,20 @@ Credentials stay outside reports. No third-party Python packages are required.
 """
 import argparse
 import csv
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime as dt
 import json
 import os
 from pathlib import Path
 import sys
+import subprocess
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from search_console_actions import live_diagnostics, write_action_report
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / '.wrangler' / 'search-console'
@@ -150,14 +154,30 @@ def read_urls(args):
     return urls
 
 
-def inspect(client, site, urls):
+def inspect(client, site, urls, resume=False):
     if not site.startswith('sc-domain:') and any(not url.startswith(site) for url in urls):
         raise ConsoleError('The selected URL-prefix property does not cover all sitemap URLs. Use the domain property or the matching canonical-host property.')
     rows = []
     results = []
-    for index, url in enumerate(urls, 1):
-        result = client.request('v1/urlInspection/index:inspect', 'POST', {'inspectionUrl': url, 'siteUrl': site, 'languageCode': 'en-US'})
-        results.append({'url': url, **result})
+    cached = {}
+    cached_path = STATE / 'inspections.json'
+    if resume and cached_path.exists():
+        previous = json.loads(cached_path.read_text(encoding='utf-8'))
+        if previous['property'] == site:
+            for result in previous['results']:
+                inspected_at = result.get('inspectedAt', previous['checkedAt'])
+                age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(inspected_at)
+                if 0 <= age.total_seconds() < 3600:
+                    cached[result['url']] = result | {'inspectedAt': inspected_at}
+    def fetch(url):
+        return cached.get(url) or client.request('v1/urlInspection/index:inspect', 'POST', {'inspectionUrl': url, 'siteUrl': site, 'languageCode': 'en-US'})
+    pool = ThreadPoolExecutor(max_workers=3)
+    pending = {pool.submit(fetch, url): url for url in urls}
+    try:
+      for index, future in enumerate(as_completed(pending), 1):
+        url = pending[future]
+        result = future.result()
+        results.append({'url': url, **result, 'inspectedAt': result.get('inspectedAt', dt.datetime.now(dt.timezone.utc).isoformat())})
         details = result.get('inspectionResult', {})
         status = details.get('indexStatusResult', {})
         rows.append({'url': url, **{key: status.get(key, '') for key in (
@@ -171,13 +191,81 @@ def inspect(client, site, urls):
             writer.writeheader()
             writer.writerows(rows)
         print(f'[{index}/{len(urls)}] {url}: {status.get("coverageState", "No index status returned")}', flush=True)
-        time.sleep(0.2)
+    finally:
+        pool.shutdown(wait=True, cancel_futures=True)
     return rows
+
+
+def run_all(client, property_info, args):
+    site = property_info['siteUrl']
+    path = client.site_path(site)
+    STATE.mkdir(parents=True, exist_ok=True)
+    # Use the published sitemap, never an unshipped local build.
+    live = STATE / 'live-sitemap.xml'
+    if os.name == 'nt':
+        command = "$ErrorActionPreference='Stop'; $r=Invoke-WebRequest -UseBasicParsing -Uri 'https://golden-wings-robyn.com/sitemap.xml'; [Console]::OutputEncoding=[Text.UTF8Encoding]::new($false); [Console]::Write([string]$r.Content)"
+        result = subprocess.run(['pwsh', '-NoProfile', '-Command', command], capture_output=True, check=True)
+        live.write_bytes(result.stdout)
+    else:
+        with urllib.request.urlopen(ORIGIN + '/sitemap.xml', timeout=40) as response:
+            live.write_bytes(response.read())
+    args.sitemap_file = str(live)
+    urls = read_urls(args)
+    sitemaps = client.request(path + '/sitemaps')
+    if args.command == 'repair':
+        backup = save('sitemaps-before-repair-' + dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '.json', sitemaps)
+        client.request(path + '/sitemaps/' + urllib.parse.quote(ORIGIN + '/sitemap.xml', safe=''), 'PUT')
+        obsolete = {ORIGIN + '/sitemap-0.xml', 'https://www.golden-wings-robyn.com/sitemap.xml', 'http://www.golden-wings-robyn.com/sitemap.xml'}
+        removed = []
+        for entry in sitemaps.get('sitemap', []):
+            if entry['path'] in obsolete:
+                client.request(path + '/sitemaps/' + urllib.parse.quote(entry['path'], safe=''), 'DELETE')
+                removed.append(entry['path'])
+        sitemaps = client.request(path + '/sitemaps')
+        if any(s['path'] in obsolete for s in sitemaps.get('sitemap', [])):
+            raise ConsoleError('An obsolete sitemap registration remains after cleanup.')
+        save('repair-receipt.json', {'completedAt': dt.datetime.now(dt.timezone.utc).isoformat(), 'sitemap': ORIGIN + '/sitemap.xml', 'removed': removed, 'backup': str(backup)})
+        print(f'Resubmitted live sitemap; removed {len(removed)} obsolete sitemap registrations.', flush=True)
+    # Register the live sitemap if it has not already been submitted.
+    if not any(s.get('path') == ORIGIN + '/sitemap.xml' for s in sitemaps.get('sitemap', [])):
+        client.request(path + '/sitemaps/' + urllib.parse.quote(ORIGIN + '/sitemap.xml', safe=''), 'PUT')
+        sitemaps = client.request(path + '/sitemaps')
+    save('status.json', {'property': property_info, 'sitemaps': sitemaps})
+    rows = inspect(client, site, urls, resume=True)
+    print('Checking live HTTP responses, canonicals, robots directives, titles, and incoming links...', flush=True)
+    diagnostics = live_diagnostics(STATE, urls)
+    end = args.end_date or dt.date.today() - dt.timedelta(days=3)
+    start = args.start_date or end - dt.timedelta(days=27)
+    performance = {'property': site, 'startDate': str(start), 'endDate': str(end), 'reports': {}}
+    for dimension in ['PAGE', 'QUERY']:
+        performance['reports'][dimension.lower()] = client.request(path + '/searchAnalytics/query', 'POST',
+            {'startDate': str(start), 'endDate': str(end), 'dimensions': [dimension], 'rowLimit': 25000, 'dataState': 'FINAL'})
+    save('performance.json', performance)
+    counts = Counter(r['coverageState'] or 'No status returned' for r in rows)
+    summary = {'property': site, 'liveSitemapUrls': len(urls), 'inspected': len(rows),
+               'indexingStatus': dict(counts), 'needsAttention': [r for r in rows if r['verdict'] != 'PASS'],
+               'sitemapIssues': [s for s in sitemaps.get('sitemap', []) if int(s.get('errors', 0)) or int(s.get('warnings', 0))],
+               'completedAt': dt.datetime.now(dt.timezone.utc).isoformat()}
+    save('summary.json', summary)
+    lines = [f'# Golden Wings Search Console', '', f'Property: {site}', f'Checked all {len(rows)} live sitemap URLs.', '', '## Google indexing results', '']
+    lines += [f'- {status}: {count}' for status, count in counts.items()]
+    lines += ['', '## Pages needing attention', '']
+    for row in summary['needsAttention']:
+        lines.append(f'- {row["url"]}: {row["coverageState"]}. Google canonical: {row["googleCanonical"] or "none reported"}.')
+    if not summary['needsAttention']:
+        lines.append('None reported by Google.')
+    lines += ['', '## Sitemap warnings and errors', '']
+    lines += [f'- {s["path"]}: {s.get("errors", "0")} errors, {s.get("warnings", "0")} warnings.' for s in summary['sitemapIssues']] or ['None reported.']
+    lines += ['', f'Performance period: {start} through {end}. Full results: performance.json.', '', 'Full per-page results: inspections.csv and inspections.json.', '']
+    report = STATE / 'report.md'
+    report.write_text('\n'.join(lines), encoding='utf-8')
+    action_counts = write_action_report(STATE, rows, diagnostics, summary, performance)
+    print(json.dumps({'completed': True, 'checked': len(rows), 'indexing': dict(counts), 'actions': action_counts, 'report': str(report)}, indent=2))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['status', 'audit', 'submit', 'performance'])
+    parser.add_argument('command', nargs='?', default='run', choices=['run', 'repair', 'status', 'audit', 'submit', 'performance'])
     parser.add_argument('--property', help='Existing domain or URL-prefix property; detected by default.')
     parser.add_argument('--token-env', default='GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN')
     parser.add_argument('--token-file', help='Local file containing an OAuth access token, never an API key.')
@@ -195,7 +283,9 @@ def main():
     site = property_info['siteUrl']
     path = client.site_path(site)
     print(f'Property: {site} ({property_info.get("permissionLevel", "unknown")})')
-    if args.command == 'status':
+    if args.command in ('run', 'repair'):
+        run_all(client, property_info, args)
+    elif args.command == 'status':
         sitemaps = client.request(path + '/sitemaps')
         report = save('status.json', {'property': property_info, 'sitemaps': sitemaps})
         print(json.dumps(sitemaps, indent=2))
@@ -229,6 +319,6 @@ def main():
 if __name__ == '__main__':
     try:
         main()
-    except (ConsoleError, OSError, ValueError, ET.ParseError) as error:
+    except (ConsoleError, OSError, ValueError, ET.ParseError, subprocess.CalledProcessError) as error:
         print(f'ERROR: {error}', file=sys.stderr)
         sys.exit(1)
