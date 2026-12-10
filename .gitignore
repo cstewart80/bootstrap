@@ -1,4 +1,9 @@
 # Media and archives are hosted on Cloudflare, not in git
+*.wav
+*.mp3
+*.mov
+*.mp4
+*.webm
 *.zip
 *.bsdesign
 *.webp
@@ -30,6 +35,6 @@ node_modules/
 /.claude/worktrees/
 /avif-log-*.txt
 /index.html.tmp
-
+/handoff/
 *.mp4
 *.pdf
