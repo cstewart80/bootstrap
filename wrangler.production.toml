@@ -15,3 +15,7 @@ not_found_handling = "404-page"
 
 [observability]
 enabled = true
+
+[[d1_databases]]
+binding = "CONTACT_DB"
+database_id = "d741aaea-6654-4f73-ac29-cff95a1b01d2"
