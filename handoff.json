@@ -1,0 +1,109 @@
+{
+  "handoff_version": 1,
+  "project": "Golden Wings Bootstrap Studio website",
+  "created_at": "2026-12-10",
+  "status": "completed",
+  "scope": {
+    "goal": "Replace local image paths in the current production HTML with absolute URLs to existing Cloudflare-hosted images.",
+    "changed_attributes": [
+      "img[src]",
+      "img[srcset]"
+    ],
+    "constraints_observed": [
+      "HTML image references only; no CSS, JavaScript, content, design, or Bootstrap Studio source files were intentionally changed.",
+      "Existing manually handled imagedelivery.net URLs were left untouched.",
+      "No files were uploaded; no build, deployment, commit, or push was run."
+    ]
+  },
+  "mapping_basis": {
+    "upload_script": "handoff/Upload-Assets.ps1",
+    "script_default_source": "index.html.pre-export/assets",
+    "script_default_r2_bucket": "golden-wings-robyn-media",
+    "r2_custom_domain": "https://site.golden-wings-robyn.com",
+    "upload_log": "handoff/upload-log-2026-11-26-110113.txt",
+    "successful_image_keys_in_log": 199,
+    "current_distinct_local_image_paths_before_change": 164,
+    "paths_with_same_basename_as_logged_upload": 155,
+    "same_basename_matches_including_exact_key_matches": 155,
+    "remaining_paths_without_same_basename_upload": 9,
+    "mapping_rule": "Use the logged R2 object key with its uploaded extension when the current local path has a unique same-basename key. Use the existing Cloudflare-backed site URL for unmatched files that returned HTTP 200 at that path. The invalid /assets/img/g logo reference was replaced with the corrected logo path already specified by handoff/prepare-production.mjs.",
+    "cache_query_handling": "Removed local ?h= query strings from rewritten URLs; the destination is the uploaded Cloudflare object path."
+  },
+  "changes": {
+    "unique_r2_image_urls": 155,
+    "unique_cloudflare_site_domain_image_urls": 9,
+    "remaining_root_relative_image_urls": 0,
+    "special_cases": [
+      {
+        "from": "/assets/img/g?h=eb858a951563277f15e7f58cc0c4935e",
+        "to": "https://golden-wings-robyn.com/assets/img/gwssq-GWSSQLOGO2026-tiny%20.png",
+        "reason": "The original path returned 404. The corrected file exists locally and the absolute Cloudflare-backed site URL returned HTTP 200."
+      },
+      {
+        "file": "home.html",
+        "change": "Removed the duplicated hostname from both responsive srcset candidates; both resulting R2 URLs returned HTTP 200."
+      }
+    ],
+    "files_modified_by_this_task": [
+      "caleb-blog-preview.html",
+      "charter.html",
+      "contact.html",
+      "credits.html",
+      "flight-delay.html",
+      "henny.html",
+      "home.html",
+      "index.html",
+      "journey-10-documentaries-that-will-inspire-and-transform-you.html",
+      "journey-accidental-selfportraits-a-filmmakers-journey-through-time-and-memory.html",
+      "journey-bhiff-here-we-come.html",
+      "journey-dolly-parton-saint-of-rhinestones-queer-subtext-and-the-cheap-seats.html",
+      "journey-from-nickelodeon-to-the-sky-crafting-the-opening-for-golden-wings-documentary.html",
+      "journey-golden-wings-an-award-winning-documentary-on-family-legacy-and-aviation.html",
+      "journey-golden-wings-fifty-year-flight-path-celebrating-milestones-in-aviations-legacy.html",
+      "journey-golden-wings-soars-website-anniversary-celebration-amp-first-look-at-our-new-3-minute-teaser.html",
+      "journey-golden-wings-takes-flight-celebrating-wins-at-clown-international-and-independent-shorts-awards.html",
+      "journey-i-sued-meta-in-small-claims-court-and-won.html",
+      "journey-janice-engel-mentor-documentary.html",
+      "journey-jdirector-statement.html",
+      "journey-jonah-wrote-this-ws655-mlew4.html",
+      "journey-lessons-learned-from-a-virtual-screening-and-from-life.html",
+      "journey-life-meets-you-where-you-are.html",
+      "journey-making-a-no-budget-documentary.html",
+      "journey-swedish-film-awards-winner.html",
+      "journey-the-middle-seat-manifesto-a-survivors-guide-nnben-fmabn.html",
+      "journey-weight-loss-journey-golden-wings-documentary.html",
+      "journey-wrapping-up-the-holidays-and-diving-into-the-wonderful-world-of-mocha-masks-xetef-w45bk.html",
+      "journey-zucked-on-christmas-eve-part-1.html",
+      "journey.html",
+      "laurels.html",
+      "membership.html",
+      "mobile-trailer.html",
+      "press.html",
+      "privacy-policy.html",
+      "sms-opt-in.html",
+      "stewardess-college-1968.html",
+      "synopsis.html",
+      "terms-of-use.html",
+      "trailer.html"
+    ]
+  },
+  "validation": {
+    "root_relative_image_urls_after_change": 0,
+    "malformed_duplicated_srcset_urls_after_repair": 0,
+    "http_checks": {
+      "cloudflare_site_domain_image_targets": "All 9 checked targets returned HTTP 200.",
+      "responsive_r2_srcset_candidates": "Both returned HTTP 200.",
+      "r2_image_samples": "Sampled URLs returned HTTP 200; the historical upload log records successful upload entries for the source keys."
+    },
+    "non_html_files_changed_by_this_task": 0,
+    "whitespace_check": "A later git diff --check over the current worktree reported trailing whitespace on several modified one-line HTML pages. The whitespace was not cleaned because that would expand this image-reference-only task."
+  },
+  "other_worktree_changes_observed_when_creating_handoff": {
+    "note": "These appeared in git status but are not attributed to this task and were not modified as part of the image URL work.",
+    "files": [
+      "assets/css/styles.min.css",
+      "assets/js/script.min.js",
+      "galleria.html"
+    ]
+  }
+}
