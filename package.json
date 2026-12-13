@@ -5,17 +5,12 @@
   "description": "golden-wings-robyn.com static site (Bootstrap Studio export) + shell handoff scripts",
   "type": "module",
   "scripts": {
-    "images": "node handoff/embed-journey-images.mjs",
-    "images:dry": "node handoff/embed-journey-images.mjs --dry-run",
-    "links": "node handoff/fix-local-links.mjs",
-    "links:dry": "node handoff/fix-local-links.mjs --dry-run",
-    "redirects": "node handoff/make-redirects.mjs",
-    "fonts": "node handoff/strip-typekit.mjs",
-    "fonts:dry": "node handoff/strip-typekit.mjs --dry-run",
-    "handoff": "npm run images:dry && npm run links:dry",
     "build:production": "node handoff/prepare-production.mjs",
     "check:production": "npm run build:production && wrangler deploy --config wrangler.production.toml --dry-run",
-    "deploy:production": "npm run build:production && wrangler deploy --config wrangler.production.toml"
+    "deploy:production": "npm run build:production && wrangler deploy --config wrangler.production.toml",
+    "validate": "node --check handoff/contact-worker.mjs && node --check handoff/prepare-production.mjs && node --check handoff/prepare-search.mjs && node handoff/repair-export.mjs --check",
+    "preview": "npm run build:production && wrangler dev --local --config wrangler.production.toml --port 8001",
+    "repair": "node handoff/repair-export.mjs"
   },
   "engines": {
     "node": ">=18"

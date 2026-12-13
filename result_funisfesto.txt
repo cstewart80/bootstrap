@@ -1,0 +1,323 @@
+assets\js\golden-wings.js:132  fetch(SCREENER_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+assets\js\script.min.js:1  document.addEventListener("DOMContentLoaded",function(){[].slice.call(document.querySelectorAll("[data-bss-tooltip]")).map(function(e){retur
+cloudflare-upload\assets\js\golden-wings.js:118  fetch(SCREENER_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+collections\my-app\.venv\Lib\site-packages\pygments\formatters\html.py:77  <meta http-equiv="content-type" content="text/html; charset=%(encoding)s">
+collections\my-app\.venv\Lib\site-packages\pygments\formatters\html.py:94  <meta http-equiv="content-type" content="text/html; charset=%(encoding)s">
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\_cocoa_builtins.py:14  COCOA_INTERFACES = {'AAAttribution', 'ABNewPersonViewController', 'ABPeoplePickerNavigationController', 'ABPersonViewController', 'ABUnknown
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\_lasso_builtins.py:422  'client_contenttype',
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\_lasso_builtins.py:2068  'client_contenttype',
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\_lasso_builtins.py:3409  'contenttype',
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\_lasso_builtins.py:4207  'mime_contenttype',
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\matlab.py:1637  "matlab.net.http.field.ContentTypeField",
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\mime.py:36  `Content-Type`
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\mime.py:43  when `Content-Type` is `multipart` and header is missing. This lexer
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\mime.py:183  attention_headers = {"content-type", "content-transfer-encoding"}
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\mime.py:195  "content-type": [
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\scripting.py:681  lsl_functions_builtin = r'\b(?:ll(?:ReturnObjectsBy(?:ID|Owner)|Json(?:2List|[GS]etValue|ValueType)|Sin|Cos|Tan|Atan2|Sqrt|Pow|Abs|Fabs|Fran
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\textfmts.py:129  """Reset the content-type state."""
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\textfmts.py:134  if match.group(1).lower() == 'content-type':
+collections\my-app\.venv\Lib\site-packages\pygments\lexers\textfmts.py:370  (r'(,\s*)(Content-type:\s*)(.+\n)',
+collections\my-app\.venv\Lib\site-packages\workers\asgi.py:58  #     request.headers.get("content-type")
+collections\my-app\.venv\Lib\site-packages\workers\response.py:105  {"content-type": "application/json"}
+collections\my-app\.venv\Lib\site-packages\workers\response.py:107  elif not options["headers"].has("content-type"):
+collections\my-app\.venv\Lib\site-packages\workers\response.py:108  options["headers"].set("content-type", "application/json")
+collections\my-app\.venv\Lib\site-packages\workers\response.py:173  if "content-type" in self.headers:
+collections\my-app\.venv\Lib\site-packages\workers\response.py:174  body.append(f"content_type={self.headers['content-type']!r}")
+collections\my-app\.venv\Lib\site-packages\cgi.py:176  qs = ''                     # Unknown content-type
+collections\my-app\.venv\Lib\site-packages\cgi.py:201  pdict: dictionary containing other parameters of content-type header
+collections\my-app\.venv\Lib\site-packages\cgi.py:236  """Parse a Content-type like header.
+collections\my-app\.venv\Lib\site-packages\cgi.py:238  Return the main content-type and a dictionary of options.
+collections\my-app\.venv\Lib\site-packages\cgi.py:308  type: the content-type, or None if not specified
+collections\my-app\.venv\Lib\site-packages\cgi.py:310  type_options: dictionary of options specified on the content-type
+collections\my-app\.venv\Lib\site-packages\cgi.py:367  for the page sending the form (content-type : meta http-equiv or
+collections\my-app\.venv\Lib\site-packages\cgi.py:392  headers = {'content-type':
+collections\my-app\.venv\Lib\site-packages\cgi.py:397  # Set default content-type for POST to what's traditional
+collections\my-app\.venv\Lib\site-packages\cgi.py:398  headers['content-type'] = "application/x-www-form-urlencoded"
+collections\my-app\.venv\Lib\site-packages\cgi.py:400  headers['content-type'] = environ['CONTENT_TYPE']
+collections\my-app\.venv\Lib\site-packages\cgi.py:445  # Process content-type header
+collections\my-app\.venv\Lib\site-packages\cgi.py:447  # Honor any existing content-type header.  But if there is no
+collections\my-app\.venv\Lib\site-packages\cgi.py:448  # content-type header, use some sensible defaults.  Assume
+collections\my-app\.venv\Lib\site-packages\cgi.py:452  # bogus clients which erroneously forget to include a content-type
+collections\my-app\.venv\Lib\site-packages\cgi.py:455  # See below for what we do if there does exist a content-type header,
+collections\my-app\.venv\Lib\site-packages\cgi.py:457  if 'content-type' in self.headers:
+collections\my-app\.venv\Lib\site-packages\cgi.py:458  ctype, pdict = parse_header(self.headers['content-type'])
+collections\my-app\.venv\Lib\site-packages\cgi.py:857  print("Content-type: text/html")
+collections\my-app\.venv\Lib\site-packages\cgitb.py:38  return '''Content-Type: text/html
+collections\my-app\.venv-workers\Lib\site-packages\pyodide\http\pyxhr.py:168  JSON data to send (automatically sets Content-Type)
+collections\my-app\.venv-workers\Lib\site-packages\pyodide\http\pyxhr.py:216  headers["Content-Type"] = "application/json"
+collections\my-app\.venv-workers\Lib\site-packages\workers\asgi.py:68  #     request.headers.get("content-type")
+collections\my-app\.venv-workers\Lib\site-packages\workers\response.py:105  {"content-type": "application/json"}
+collections\my-app\.venv-workers\Lib\site-packages\workers\response.py:107  elif not options["headers"].has("content-type"):
+collections\my-app\.venv-workers\Lib\site-packages\workers\response.py:108  options["headers"].set("content-type", "application/json")
+collections\my-app\.venv-workers\Lib\site-packages\workers\response.py:173  if "content-type" in self.headers:
+collections\my-app\.venv-workers\Lib\site-packages\workers\response.py:174  body.append(f"content_type={self.headers['content-type']!r}")
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:176  qs = ''                     # Unknown content-type
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:201  pdict: dictionary containing other parameters of content-type header
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:236  """Parse a Content-type like header.
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:238  Return the main content-type and a dictionary of options.
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:308  type: the content-type, or None if not specified
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:310  type_options: dictionary of options specified on the content-type
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:367  for the page sending the form (content-type : meta http-equiv or
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:392  headers = {'content-type':
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:397  # Set default content-type for POST to what's traditional
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:398  headers['content-type'] = "application/x-www-form-urlencoded"
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:400  headers['content-type'] = environ['CONTENT_TYPE']
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:445  # Process content-type header
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:447  # Honor any existing content-type header.  But if there is no
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:448  # content-type header, use some sensible defaults.  Assume
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:452  # bogus clients which erroneously forget to include a content-type
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:455  # See below for what we do if there does exist a content-type header,
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:457  if 'content-type' in self.headers:
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:458  ctype, pdict = parse_header(self.headers['content-type'])
+collections\my-app\.venv-workers\Lib\site-packages\cgi.py:857  print("Content-type: text/html")
+collections\my-app\.venv-workers\Lib\site-packages\cgitb.py:38  return '''Content-Type: text/html
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\workers\asgi.py:68  #     request.headers.get("content-type")
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\workers\response.py:105  {"content-type": "application/json"}
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\workers\response.py:107  elif not options["headers"].has("content-type"):
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\workers\response.py:108  options["headers"].set("content-type", "application/json")
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\workers\response.py:173  if "content-type" in self.headers:
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\workers\response.py:174  body.append(f"content_type={self.headers['content-type']!r}")
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:176  qs = ''                     # Unknown content-type
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:201  pdict: dictionary containing other parameters of content-type header
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:236  """Parse a Content-type like header.
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:238  Return the main content-type and a dictionary of options.
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:308  type: the content-type, or None if not specified
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:310  type_options: dictionary of options specified on the content-type
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:367  for the page sending the form (content-type : meta http-equiv or
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:392  headers = {'content-type':
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:397  # Set default content-type for POST to what's traditional
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:398  headers['content-type'] = "application/x-www-form-urlencoded"
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:400  headers['content-type'] = environ['CONTENT_TYPE']
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:445  # Process content-type header
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:447  # Honor any existing content-type header.  But if there is no
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:448  # content-type header, use some sensible defaults.  Assume
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:452  # bogus clients which erroneously forget to include a content-type
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:455  # See below for what we do if there does exist a content-type header,
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:457  if 'content-type' in self.headers:
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:458  ctype, pdict = parse_header(self.headers['content-type'])
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgi.py:857  print("Content-type: text/html")
+collections\my-app\.venv-workers\pyodide-venv\Lib\site-packages\cgitb.py:38  return '''Content-Type: text/html
+collections\my-app\python_modules\workers\asgi.py:68  #     request.headers.get("content-type")
+collections\my-app\python_modules\workers\response.py:105  {"content-type": "application/json"}
+collections\my-app\python_modules\workers\response.py:107  elif not options["headers"].has("content-type"):
+collections\my-app\python_modules\workers\response.py:108  options["headers"].set("content-type", "application/json")
+collections\my-app\python_modules\workers\response.py:173  if "content-type" in self.headers:
+collections\my-app\python_modules\workers\response.py:174  body.append(f"content_type={self.headers['content-type']!r}")
+collections\my-app\python_modules\cgi.py:176  qs = ''                     # Unknown content-type
+collections\my-app\python_modules\cgi.py:201  pdict: dictionary containing other parameters of content-type header
+collections\my-app\python_modules\cgi.py:236  """Parse a Content-type like header.
+collections\my-app\python_modules\cgi.py:238  Return the main content-type and a dictionary of options.
+collections\my-app\python_modules\cgi.py:308  type: the content-type, or None if not specified
+collections\my-app\python_modules\cgi.py:310  type_options: dictionary of options specified on the content-type
+collections\my-app\python_modules\cgi.py:367  for the page sending the form (content-type : meta http-equiv or
+collections\my-app\python_modules\cgi.py:392  headers = {'content-type':
+collections\my-app\python_modules\cgi.py:397  # Set default content-type for POST to what's traditional
+collections\my-app\python_modules\cgi.py:398  headers['content-type'] = "application/x-www-form-urlencoded"
+collections\my-app\python_modules\cgi.py:400  headers['content-type'] = environ['CONTENT_TYPE']
+collections\my-app\python_modules\cgi.py:445  # Process content-type header
+collections\my-app\python_modules\cgi.py:447  # Honor any existing content-type header.  But if there is no
+collections\my-app\python_modules\cgi.py:448  # content-type header, use some sensible defaults.  Assume
+collections\my-app\python_modules\cgi.py:452  # bogus clients which erroneously forget to include a content-type
+collections\my-app\python_modules\cgi.py:455  # See below for what we do if there does exist a content-type header,
+collections\my-app\python_modules\cgi.py:457  if 'content-type' in self.headers:
+collections\my-app\python_modules\cgi.py:458  ctype, pdict = parse_header(self.headers['content-type'])
+collections\my-app\python_modules\cgi.py:857  print("Content-type: text/html")
+collections\my-app\python_modules\cgitb.py:38  return '''Content-Type: text/html
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:71  Check the Content-Type header to ensure the response contains a Simple
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:74  Raises `_NotAPIContent` if the content type is not a valid content-type.
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:76  content_type = response.headers.get("Content-Type", "Unknown")
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:119  check the Content-Type is HTML or Simple API, to avoid downloading a
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:123  3. Check the Content-Type header to make sure we got a Simple API response,
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:170  resp.headers.get("Content-Type", "Unknown"),
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:178  if headers and "Content-Type" in headers:
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:180  m["content-type"] = headers["Content-Type"]
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:317  response.headers["Content-Type"],
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:361  "Skipping page %s because the %s request got Content-Type: %s. "
+collections\my-app\venv\Lib\site-packages\pip\_internal\index\collector.py:362  "The only supported Content-Types are application/vnd.pypi.simple.v1+json, "
+collections\my-app\venv\Lib\site-packages\pip\_internal\metadata\_json.py:17  ("Description-Content-Type", False),
+collections\my-app\venv\Lib\site-packages\pip\_internal\network\download.py:86  m["content-type"] = content_disposition
+collections\my-app\venv\Lib\site-packages\pip\_internal\network\download.py:106  ext = mimetypes.guess_extension(resp.headers.get("content-type", ""))
+collections\my-app\venv\Lib\site-packages\pip\_internal\network\download.py:150  content_type = resp.headers.get("Content-Type", "")
+collections\my-app\venv\Lib\site-packages\pip\_internal\network\download.py:186  content_type = resp.headers.get("Content-Type", "")
+collections\my-app\venv\Lib\site-packages\pip\_internal\network\session.py:241  "Content-Type": content_type,
+collections\my-app\venv\Lib\site-packages\pip\_internal\network\xmlrpc.py:45  headers = {"Content-Type": "text/xml"}
+collections\my-app\venv\Lib\site-packages\pip\_internal\utils\unpacking.py:331  "Cannot unpack file %s (downloaded from %s, content-type: %s); "
+collections\my-app\venv\Lib\site-packages\pip\_vendor\distlib\index.py:496  'Content-type': ct,
+collections\my-app\venv\Lib\site-packages\pip\_vendor\distlib\locators.py:784  content_type = headers.get('Content-Type', '')
+collections\my-app\venv\Lib\site-packages\pip\_vendor\distlib\metadata.py:84  _566_FIELDS = _426_FIELDS + ('Description-Content-Type', 'Requires', 'Provides', 'Obsoletes')
+collections\my-app\venv\Lib\site-packages\pip\_vendor\distlib\metadata.py:86  _566_MARKERS = ('Description-Content-Type', )
+collections\my-app\venv\Lib\site-packages\pip\_vendor\distlib\util.py:934  ct = headers.get('Content-Type')
+collections\my-app\venv\Lib\site-packages\pip\_vendor\packaging\metadata.py:256  "description-content-type": "description_content_type",
+collections\my-app\venv\Lib\site-packages\pip\_vendor\packaging\metadata.py:571  message["content-type"] = value
+collections\my-app\venv\Lib\site-packages\pip\_vendor\packaging\metadata.py:576  message["content-type"].params,
+collections\my-app\venv\Lib\site-packages\pip\_vendor\packaging\metadata.py:578  # Check if content-type is valid or defaulted to `text/plain` and thus was
+collections\my-app\venv\Lib\site-packages\pip\_vendor\packaging\metadata.py:809  """:external:ref:`core-metadata-description-content-type` (validated)"""
+collections\my-app\venv\Lib\site-packages\pip\_vendor\pygments\formatters\html.py:82  <meta http-equiv="content-type" content="text/html; charset=%(encoding)s">
+collections\my-app\venv\Lib\site-packages\pip\_vendor\pygments\formatters\html.py:99  <meta http-equiv="content-type" content="text/html; charset=%(encoding)s">
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\models.py:566  # Add content-type if it wasn't explicitly provided.
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\models.py:567  if content_type and ("content-type" not in self.headers):
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\models.py:568  self.headers["Content-Type"] = content_type
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\models.py:922  # Try charset from content-type
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\sessions.py:229  purged_headers = ("Content-Length", "Content-Type", "Transfer-Encoding")
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\utils.py:546  content_type = headers.get("content-type")
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\utils.py:598  1. charset from content-type
+collections\my-app\venv\Lib\site-packages\pip\_vendor\requests\utils.py:614  # Try charset from content-type
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\_collections.py:280  "Content-Type",
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\exceptions.py:59  """Raised when automatic decoding based on Content-Type fails."""
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:12  Guess the "Content-Type" of a file.
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:15  The filename to guess the "Content-Type" of using :mod:`mimetypes`.
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:17  If no "Content-Type" can be guessed, default to `default`.
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:236  sort_keys = ["Content-Disposition", "Content-Type", "Content-Location"]
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:255  This method overrides "Content-Disposition", "Content-Type" and
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:259  The 'Content-Type' of the request body.
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\fields.py:273  self.headers["Content-Type"] = content_type
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\request.py:141  Note that if ``headers`` are supplied, the 'Content-Type' header will
+collections\my-app\venv\Lib\site-packages\pip\_vendor\urllib3\request.py:168  extra_kw["headers"] = {"Content-Type": content_type}
+handoff\cloudflare-image-urls.json:2  "source_log": "handoff/upload-log-2026-11-26-110113.txt",
+handoff\cloudflare-image-urls.json:3  "source_bucket": "golden-wings-robyn-media",
+handoff\extract-warc-html.mjs:59  const mime = (record.httpHeaders?.headers.get('content-type') || '').toLowerCase();
+handoff\search_console.py:58  headers['Content-Type'] = 'application/x-www-form-urlencoded' if form else 'application/json'
+handoff\Upload-Assets.ps1:11  [string]$Bucket = "golden-wings-robyn-media",
+handoff\Upload-Assets.ps1:37  $log = Join-Path $PSScriptRoot ("upload-log-{0}.txt" -f (Get-Date -Format "yyyy-MM-dd-HHmmss"))
+handoff\Upload-Assets.ps1:46  $out = & npx wrangler r2 object put "$Bucket/$key" --file "$($f.FullName)" --content-type $ct --remote 2>&1
+index.html.pre-export\assets\js\golden-wings.js:56  fetch(SCREENER_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+screener-worker\src\index.js:15  "Access-Control-Allow-Headers": "Content-Type",
+screener-worker\src\index.js:21  new Response(JSON.stringify(body), { status, headers: { ...headers, "Content-Type": "application/json" } });
+screener-worker\src\index.js:57  contentType: "text/plain",
+site-archive-raw\assets.squarespace.com\@sqs\polyfiller\1.6\modern.js:1  (()=>{var t,r={481:(t,r,e)=>{var n=e(8807),o=e(8427),i=TypeError;t.exports=function(t){if(n(t))return t;throw i(o(t)+" is not a function")}}
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\19969-99e526ffbcc132e6-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["19969"],{562963:(function(a){(()=>{var u={437:(n=>{var t
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\25331-d7ee58366f33e1f0-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["25331"],{239176:(function(a,c,t){"use strict";t(392338),
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\25331-d7ee58366f33e1f0-min.en-US.js:3  `):" "+Xe(y[0]):"as no adapter specified";throw new i.Z("There is no suitable adapter to dispatch the request "+S,"ERR_NOT_SUPPORT")}return 
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\25331-d7ee58366f33e1f0-min.en-US.js:7  `+O)}}catch{}}throw o}}_request(s,u){typeof s=="string"?(u=u||{},u.url=s):u=s||{},u=re(this.defaults,u);const{transitional:o,paramsSerialize
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\25331-d7ee58366f33e1f0-min.en-US.js:8  `)}getSetCookie(){return this.get("set-cookie")||[]}get[Symbol.toStringTag](){return"AxiosHeaders"}static from(l){return l instanceof this?l
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\68404-28a8fd4dc839f023-min.en-US.js:472  `,e&&t.setAttribute("nonce",e),t}function Nu({h:e}){return function({action:n,setAction:r,options:i}){return e("div",{class:"editor__tool-co
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\68404-28a8fd4dc839f023-min.en-US.js:478  `).reduce((n,r)=>{const[i,s]=r.split(": ");return s&&(n[i.toLowerCase()]=s),n},{}):{}}var kt=u(522666);const lm="GraphQLClient",cm=(e=>({nam
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\68404-28a8fd4dc839f023-min.en-US.js:484  `;if(typeof e=="string")n=`${r}${e}`;else{const s=new TextEncoder().encode(r);n=new Uint8Array(s.length+e.length),n.set(s),n.set(e,s.length)
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\68404-28a8fd4dc839f023-min.en-US.js:486  or you can use record.mirror to access the mirror instance during recording.`;let Ib={map:{},getId(){return console.error(pi),-1},getNode(){
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\68404-28a8fd4dc839f023-min.en-US.js:501  `),typeof de=="string"||de instanceof Uint8Array)se(de);else{let G;try{G=JSON.stringify(de)}catch{G=JSON.stringify((0,x.Fv)(de))}se(G)}}retu
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\89605-f648f366a12c999d-min.en-US.js:1  "use strict";(globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["89605"],{338435:(function(R,O,_){_.d(O,{T:(
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\92732-0b5af7d254d10cd2-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["92732"],{148304:(function(d){"use strict";d.exports={fil
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\92732-572dc8f28ee0c34d-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["92732"],{148304:(function(d){"use strict";d.exports={fil
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\async-commerce-cart-page-7ee7e3bfdd716dd4-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["99025"],{315805:(function(y){"use strict";y.exports={ins
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\async-render-donation-form-79e94af123c7d1d8-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["9831"],{760059:(function(n,l){"use strict";Object.define
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\comments-42049f58670fcd5d-min.en-US.js:44  */function c(Z,Ee){var Se=Z.length;Z.push(Ee);e:for(;0<Se;){var V=Se-1>>>1,K=Z[V];if(0<h(K,Ee))Z[V]=Ee,Z[Se]=K,Se=V;else break e}}function p
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\commerce-e51aea8da0afcc64-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["98785"],{275917:(function(T){"use strict";T.exports={}})
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\commerce-e51aea8da0afcc64-min.en-US.js:2  [STACK TRACE TRUNCATED]`),R.url=window.location.href||"",R.userAgent=window.navigator.userAgent;try{v.push({event:L,data:JSON.stringify(Obje
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\commerce-e51aea8da0afcc64-min.en-US.js:15  Ensure that the consuming application/library is calling "setI18nInstance"`);return E}}}function c(p){return Object.keys(p).filter(v=>v!=="s
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\commerce-e51aea8da0afcc64-min.en-US.js:506  `}),368502:(function(T,y,l){"use strict";l.d(y,{Ar:()=>W,Kc:()=>Q,Zj:()=>R,bZ:()=>L,gm:()=>D,ll:()=>S,qR:()=>b,s3:()=>F});var h=l(181699),c=
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\commerce-e51aea8da0afcc64-min.en-US.js:508  In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`)}T.exports=y,T.exports.__esModule=!0,T.exports.default=T
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-75ed080b594d6d40-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["8016"],{932209:(function(p){"use strict";p.exports={}}),
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-75ed080b594d6d40-min.en-US.js:2  [STACK TRACE TRUNCATED]`),S.url=window.location.href||"",S.userAgent=window.navigator.userAgent;try{n.push({event:y,data:JSON.stringify(Obje
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-75ed080b594d6d40-min.en-US.js:5  Ensure that the consuming application/library is calling "setI18nInstance"`);return c}}}function s(r){return Object.keys(r).filter(n=>n!=="s
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-75ed080b594d6d40-min.en-US.js:64  In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`)}var K,re=!0,pe=!1;return{s:function(){N=N.call(M)},n:fu
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-75ed080b594d6d40-min.en-US.js:69  `;this.ref.path.setAttribute("d",be),this.ref.pathGroup.setAttribute("transform",`translate(0, ${x*.05})`),this.ref.pathHitbox.setAttribute(
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-75ed080b594d6d40-min.en-US.js:71  In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`)}p.exports=l,p.exports.__esModule=!0,p.exports.default=p
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-vendors-d121d5c2e821db1f-min.en-US.js:19  In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`)}m.exports=C,m.exports.__esModule=!0,m.exports.default=m
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-vendors-d121d5c2e821db1f-min.en-US.js:21  `):" "+Xt(Se[0]):"as no adapter specified";throw new I.Z("There is no suitable adapter to dispatch the request "+Me,"ERR_NOT_SUPPORT")}retur
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-vendors-d121d5c2e821db1f-min.en-US.js:25  `+ye)}}catch{}}throw se}}_request(ie,ue){typeof ie=="string"?(ue=ue||{},ue.url=ie):ue=ie||{},ue=fe(this.defaults,ue);const{transitional:se,p
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-vendors-d121d5c2e821db1f-min.en-US.js:26  `)}getSetCookie(){return this.get("set-cookie")||[]}get[Symbol.toStringTag](){return"AxiosHeaders"}static from(L){return L instanceof this?L
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\common-vendors-stable-784b947826b4c445-min.en-US.js:8  \v\f\r \xA0\u1680\u180E\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200A\u2028\u2029\u202F\u205F\u3000\uFEFF`,c="[	-\r \xA0
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\dialog-7735654fd1551dd5-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["42370"],{471378:(function(f){"use strict";f.exports={sea
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\dialog-7735654fd1551dd5-min.en-US.js:13  `,_}},withUniqueId:function(m){var _;return m.data&&(_=A.Handlebars.createFrame(m.data),_.uniqueId=A.guid()),m.fn(this,{data:_})}};A.namespa
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\extension-scripts-746b31ffe8ee988e-min.en-US.js:4  `+g.prev}function _(i,g){var I=Be(i),X=[];if(I){X.length=i.length;for(var re=0;re<i.length;re++)X[re]=Ne(i,re)?g(i[re],i):""}var J=typeof ie
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\extension-scripts-746b31ffe8ee988e-min.en-US.js:6  `):" "+We(B[0]):"as no adapter specified";throw new a.Z("There is no suitable adapter to dispatch the request "+U,"ERR_NOT_SUPPORT")}return 
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\extension-scripts-746b31ffe8ee988e-min.en-US.js:10  `+L)}}catch{}}throw C}}_request(P,N){typeof P=="string"?(N=N||{},N.url=P):N=P||{},N=Y(this.defaults,N);const{transitional:C,paramsSerializer
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\extension-scripts-746b31ffe8ee988e-min.en-US.js:11  `)}getSetCookie(){return this.get("set-cookie")||[]}get[Symbol.toStringTag](){return"AxiosHeaders"}static from(u){return u instanceof this?u
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\performance-a90c50870a0678c5-min.en-US.js:1  "use strict";(globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["25368"],{696822:(function(Se,q){Object.defi
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\performance-feefd6490a3253d1-min.en-US.js:1  "use strict";(globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["25368"],{696822:(function(Se,q){Object.defi
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\product-quick-view-0947ad13046aec41-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["74415"],{477589:(function(I){"use strict";I.exports={}})
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\product-quick-view-0947ad13046aec41-min.en-US.js:2  [STACK TRACE TRUNCATED]`),N.url=window.location.href||"",N.userAgent=window.navigator.userAgent;try{g.push({event:L,data:JSON.stringify(Obje
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\product-quick-view-0947ad13046aec41-min.en-US.js:15  Ensure that the consuming application/library is calling "setI18nInstance"`);return y}}}function c(p){return Object.keys(p).filter(g=>g!=="s
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\product-quick-view-0947ad13046aec41-min.en-US.js:475  `}),368502:(function(I,w,d){"use strict";d.d(w,{Ar:()=>G,Kc:()=>q,Zj:()=>N,bZ:()=>L,gm:()=>O,ll:()=>E,qR:()=>b,s3:()=>D});var m=d(181699),c=
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\search-page-305401ddcbfa5f68-min.en-US.js:1  (globalThis.webpackChunkextract_css=globalThis.webpackChunkextract_css||[]).push([["17868"],{212156:(function(l){"use strict";l.exports={}})
+site-archive-raw\assets.squarespace.com\universal\scripts-compressed\search-page-305401ddcbfa5f68-min.en-US.js:66  `},compiler:[8,">= 4.3.0"],main:function(E,u,v,h,p){var y,f=E.lookupProperty||function(d,g){if(Object.prototype.hasOwnProperty.call(d,g))ret
+site-archive-raw\cdn.weglot.com\weglot_squarespace-12.5.0.min__api_key=wg_71d1e6fba94109a9f362dd9e59a7e3667.js:1  var Weglot=function(){"use strict";var e,t={},n={v1:[],v2:["ABBR","ACRONYM","B","BDO","BIG","CITE","EM","I","KBD","Q","SMALL","STRONG","SUB"
+site-archive-raw\customer-e46l63ee4ck01nmz.cloudflarestream.com\embed\sdk-iframe-integration.fla9.latest.js:23  */function ez(e){var t;e instanceof ez?(e$(this,e.Ea),this.pb=e.pb,this.Ha=e.Ha,eH(this,e.Kb),this.qa=e.qa,eV(this,e.g.clone()),this.fb=e.fb
+site-archive-raw\customer-e46l63ee4ck01nmz.cloudflarestream.com\embed\sdk-iframe-integration.fla9.latest.js:301  `),"string"==typeof n||n instanceof Uint8Array)i(n);else{let e;try{e=JSON.stringify(n)}catch{e=JSON.stringify(no(n))}i(e)}}return"string"==t
+site-archive-raw\customer-e46l63ee4ck01nmz.cloudflarestream.com\embed\sdk-iframe-integration.fla9.latest.js:774  `,t&&n.setAttribute("nonce",t),n).innerText},h=l.el.style,g=e=>{let{screenshot:t}=e,[n,r]=o.useState("highlight"),[i,l]=o.useState([]),c=o.u
+site-archive-raw\customer-e46l63ee4ck01nmz.cloudflarestream.com\embed\sdk-iframe-integration.fla9.latest.js:780  `;if("string"==typeof n)t=`${i}${n}`;else{let e=new TextEncoder().encode(i);(t=new Uint8Array(e.length+n.length)).set(e),t.set(n,e.length)}r
+site-archive-raw\customer-e46l63ee4ck01nmz.cloudflarestream.com\embed\sdk-iframe-integration.fla9.latest.js:850  `,el=e=>{let{poster:t}=e,{playbackStarted:n}=(0,A.yd)();return!t||n?null:/*#__PURE__*/E.createElement("div",{className:es,style:{backgroundI
+site-archive-raw\definitions.sqspcdn.com\website-component-definition\static-assets\website.components.video\e6560645-7c4d-4fca-a3f6-4d753d739974_562\website.components.video.visitor.js:2  websiteComponents.loader.define("website.components.video.visitor",[],()=>(()=>{var e,t,r={60280(e){var t=/^([^=]+)=([^;]*)$/,r=e.exports=fu
+site-archive-raw\lf16-cdn-tos.tiktokcdn-us.com\obj\static-tx\slardar\fe\sdk-web\browser.oci__bid=tiktok_web_embed&globalName=browserClient.js:1  !function(){"use strict";var E=function(){return(E=Object.assign||function(n){for(var t,e=1,r=arguments.length;e<r;e++)for(var o in t=argume
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:29  ***************************************************************************** */var Jr=function(e,t){return(Jr=Object.setPrototypeOf||{__pro
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:30  /*! safe-buffer. MIT License. Feross Aboukhadijeh <https://feross.org/opensource> */var n=r(116),o=n.Buffer;function a(e,t){for(var r in e)t
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:47  */r(9),r(6),r(23);var n=Object.getOwnPropertySymbols,o=Object.prototype.hasOwnProperty,a=Object.prototype.propertyIsEnumerable;function i(e)
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:57  `));t.default=e=>{var t;const{state:r,libraries:n}=s.useConnect();return e?(null===(t=r.frontity)||void 0===t?void 0:t.debug)?[{key:"debug-f
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:72  var n=function(){return(n=Object.assign||function(e){for(var t,r=1,n=arguments.length;r<n;r++)for(var o in t=arguments[r])Object.prototype.h
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:84  `)),c=Object(n.styled)("div",{target:"enrtf8o0"})("position:absolute;top:0;z-index:100;overflow:hidden;height:4px;background-color:",e=>e.co
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:124  */r(32),r(219);var n=r(0),o=60103;if(t.Fragment=60107,"function"==typeof Symbol&&Symbol.for){var a=Symbol.for;o=a("react.element"),t.Fragmen
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:137  */e.exports=function(e){return null!=e&&"object"==typeof e&&!1===Array.isArray(e)}},function(e,t,r){"use strict";r(9);var n=this&&this.__cre
+site-archive-raw\lf16-tiktok-common.tiktokcdn-us.com\obj\tiktok-web-common-tx\embed\static\tiktok-embed.module.138290e818c8f0e69c04.js:138  /*! ieee754. BSD-3-Clause License. Feross Aboukhadijeh <https://feross.org/opensource> */t.read=function(e,t,r,n,o){var a,i,s=8*o-n-1,c=(1<<
+site-archive-raw\lf16-tiktok-web.tiktokcdn-us.com\obj\tiktok-web-tx\pns\tiktok-cookie-banner\2.0.0.77\default.ttp.esm.js:22  */null===(Ze=window.HTMLSlotElement)||void 0===Ze||Ze.prototype.assignedElements;var at=["ar"],st="cookie-consent",ct="https://lf16-tiktok-c
+site-archive-raw\lf16-tiktok-web.tiktokcdn-us.com\obj\tiktok-web-tx\pns\tiktok-cookie-banner\2.0.0.77\default.ttp.esm.js:37  var n=function(){return n=Object.assign||function(e){for(var t,n=1,i=arguments.length;n<i;n++)for(var r in t=arguments[n])Object.prototype.h
+site-archive-raw\lf16-tiktok-web.tiktokcdn-us.com\obj\tiktok-web-tx\tiktok_privacy_protection_framework\loader\2.0.0.314\core__globalName=__PNS_RUNTIME__.js:1  !function(){"use strict";var e,t;!function(e){e.assertEqual=e=>{},e.assertIs=function(e){},e.assertNever=function(e){throw new Error},e.arra
+site-archive-raw\lf16-tiktok-web.tiktokcdn-us.com\obj\tiktok-web-tx\tiktok_privacy_protection_framework\loader\2.0.0.314\core__globalName=__PNS_RUNTIME__.js:3  wr=function(){return e};var e={},t=Object.prototype,r=t.hasOwnProperty,n="function"==typeof Symbol?Symbol:{},a=n.iterator||"@@iterator",i=n.
+site-archive-raw\lf16-tiktok-web.tiktokcdn-us.com\obj\tiktok-web-tx\tiktok_privacy_protection_framework\loader\2.0.0.314\index.js:2  !function(){"use strict";var e,t;!function(e){e.assertEqual=e=>{},e.assertIs=function(e){},e.assertNever=function(e){throw new Error},e.arra
+site-archive-raw\lf16-tiktok-web.tiktokcdn-us.com\obj\tiktok-web-tx\tiktok_privacy_protection_framework\loader\2.0.0.314\index.js:4  Mn=function(){return e};var e={},t=Object.prototype,n=t.hasOwnProperty,i="function"==typeof Symbol?Symbol:{},r=i.iterator||"@@iterator",a=i.
+site-archive-raw\maps.googleapis.com\maps\api\js__v=3&callback=GoogleMapsApiLoadCallback&key=AIzaSyCBTROq6LuvF.js:177  kba=function(a,b){var c=new jba;_.ek(a.Ki,"complete",()=>{if(_.Ek(a.Ki)){var d=a.Ki.Hq();var e;if(e=b)e=a.Ki,e.mh&&e.km()?(e=e.mh.getRespons
+site-archive-raw\maps.googleapis.com\maps\api\js__v=3&callback=GoogleMapsApiLoadCallback&key=AIzaSyCBTROq6LuvF.js:183  kl=function(){this.rh=this.ph=null;this.nh=this.mh=0;this.qh=[];this.sh=!1};mba=function(a){var b=a.mh?a.mh.getResponseHeader("Content-Type"
+site-archive-raw\maps.googleapis.com\maps\api\js__v=3&callback=GoogleMapsApiLoadCallback&key=AIzaSyCBTROq6LuvF.js:186  _.ql=function(a,b,c,d){b["Content-Type"]="application/json+protobuf";b["X-User-Agent"]="grpc-web-javascript/0.1";var e=b.Authorization;if(e&
+site-archive-raw\maps.googleapis.com\maps\api\js__v=3&callback=GoogleMapsApiLoadCallback&key=AIzaSyCBTROq6LuvF.js:189  Hl=function(a,b,c,d){function e(f){f&&b.appendChild(typeof f==="string"?a.createTextNode(f):f)}for(;d<c.length;d++){let f=c[d];!_.Ga(f)||_.H
+site-archive-raw\maps.googleapis.com\maps\api\js__v=3&callback=GoogleMapsApiLoadCallback&key=AIzaSyCBTROq6LuvF.js:362  d[e]);else if(typeof d.keys==="function"&&typeof d.get==="function")for(let f of d.keys())c.set(f,d.get(f));else throw Error("Unknown input 
+site-archive-raw\maps.googleapis.com\maps\api\js__v=3&callback=GoogleMapsApiLoadCallback&key=AIzaSyCBTROq6LuvF.js:638  _.B([_.hr({Ih:!1}),_.C("design:type",Array)],_.Xu.prototype,"disclosureContent",void 0);_.B([_.hr({Ih:!1}),_.C("design:type",Object)],_.Xu.p
+site-archive-raw\maps.googleapis.com\maps-api-v3\api\js\64\14a\util.js:148  _.aHa=function(a,b){b=b||{};b.crossOrigin?ZGa(a,b):$Ga(a,b)};$Ga=function(a,b){var c=new _.ya.XMLHttpRequest,d=b.po||(()=>{});c.open(b.comma
+site-archive-raw\pg.feroot.com\v1\bundle\b8c7e31b-10b0-4819-9a5c-b50b25ad9d86.js:5  !function(){function n(n,r){var t=Object.keys(n);if(Object.getOwnPropertySymbols){var e=Object.getOwnPropertySymbols(n);r&&(e=e.filter((func
+site-archive-raw\static.cloudflareinsights.com\beacon.min.js\v4513226cdae34746b4dedf0b4dfa099e1781791509496.js:1  (()=>{var t={173:function(t,e){!function(t){"use strict";class e{t;o=0;i=[];u(t){if(t.hadRecentInput)return;const e=this.i[0],n=this.i.at(-1
+site-archive-raw\static1.squarespace.com\static\vta\5c5a519771c10ba3470d8101\scripts\3900.add3212abebd132456f6.js:1  (globalThis.webpackChunknew_bedford_framework=globalThis.webpackChunknew_bedford_framework||[]).push([[3900,9195],{89437:e=>{var t=/^([^=]+)
+site-archive-raw\static1.squarespace.com\static\vta\5c5a519771c10ba3470d8101\scripts\7056.57868aba90d9d9f6c5e7.js:2  (globalThis.webpackChunknew_bedford_framework=globalThis.webpackChunknew_bedford_framework||[]).push([[7056],{72505:(t,e,r)=>{t.exports=r(18
+site-archive-raw\static1.squarespace.com\static\vta\5c5a519771c10ba3470d8101\scripts\7064.c3355fa52c00d534a2ca.js:1  (globalThis.webpackChunknew_bedford_framework=globalThis.webpackChunknew_bedford_framework||[]).push([[7064],{18638:(e,t,i)=>{"use strict";v
+site-archive-raw\static1.squarespace.com\static\vta\5c5a519771c10ba3470d8101\scripts\product-detail.e103996470c0efe61965.js:1  "use strict";(globalThis.webpackChunknew_bedford_framework=globalThis.webpackChunknew_bedford_framework||[]).push([[2982],{93369:(t,e,i)=>{i
+site-archive-raw\www.gofundme.com\ssr\_next\static\chunks\pages\_app-caee5cdd45ec1963.js:20  spurious results.`)}}return!1};class x{constructor(t,r="GraphQL request",n={line:1,column:1}){"string"==typeof t||(0,D.U)(!1,`Body must be a
+site-archive-raw\www.gofundme.com\ssr\_next\static\chunks\pages\_app-caee5cdd45ec1963.js:94  `),{};let{eventName:o,method:a,position:u}=n;if("clickedObjectIDsAfterSearch"===a&&!u)return(0,i.KV)()||console.error("error: the position p
+site-archive-raw\www.gofundme.com\ssr\_next\static\chunks\pages\_app-caee5cdd45ec1963.js:1441  `;function ez(t){let r={...u,...t};return a.IT(eY,r)}},963456:(t,r,n)=>{"use strict";n.d(r,{m:()=>a});var i=n(563033);let o=null;async funct
+site-archive-raw\www.gofundme.com\ssr\_next\static\chunks\62e82e5e-52ae6c38bc186683.js:1  (self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[67957],{599297:function(module,exports,__webpack_require__){"u">typeof navigator&&f
+site-archive-raw\www.gofundme.com\ssr\_next\static\chunks\fd1bb4e1.265ad5273fb5d284.js:1  "use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5544],{46150:(e,t,r)=>{r.r(t),r.d(t,{default:()=>t6}),"u">typeof globa
+site-archive-raw\www.gofundme.com\ssr\_next\static\oNYW_3ouaFku9368aMWGS\_buildManifest.js:1  self.__BUILD_MANIFEST=function(s,a,e,c,t,n,i,r,d,f,u,g,o,_,p,l,h,b,m,k,j,y,S,U,I,v,E,C,A,T,L,N,B,w,x,D,F,H,P,M,R,G,K,O,X,q,$,z,J,Q,V,W,Y,Z,s
+site-archive-raw\www.google.com\js\th\wZxcourZfQppHkYMx5zD1Bc-zMTDZUBWpEkAdheLgwI.js:8  'var YN=function(m,R,k,l,J,D,E){for(E=65;E!=37;)if(E==3)this.sS=x.document||document,E=47;else if(E==42){a:{if(typeof k==="function"){D=k;br
+site-archive-raw\www.gstatic.com\recaptcha\releases\XOqlk8PL_yVx6IdpLbpXdiLy\recaptcha__en.js:708  f[37](4,I,W)),K},function(V,I,W,z,m,J){if((m=[2,14,3],V-7<m[1]&&(V<<1&15)>=m[2])&&(FI[FI.length]=W,MD))for(z=I;z<ZZ.length;z++)W(dl(ZZ[z].G,
+site-archive-raw\www.gstatic.com\recaptcha\releases\XOqlk8PL_yVx6IdpLbpXdiLy\recaptcha__en.js:1101  this[W[0]]).set(V,[I]),this).R+=1,this},v.get=function(V,I,W){if(!V)return I;return W=this.EI(V),W.length>0?String(W[0]):I},34](6,lh,Error),
+site-archive-raw\www.gstatic.com\recaptcha\releases\XOqlk8PL_yVx6IdpLbpXdiLy\recaptcha__en.js:1159  this.U.UZ?0:typeof CompressionStream!=="undefined")&&(z=w[6](4,p[L[1]],4,L[1],L[2],y)),F=function(){r.MN&&r.MN.send(R,Z,Q)},R=T[6](11,y,m,th
+site-archive-raw\www.gstatic.com\recaptcha\releases\XOqlk8PL_yVx6IdpLbpXdiLy\recaptcha__en.js:1534  ["M","v","R"]);switch(F[r[2]]){case Z[1]:z={method:V.wz(),headers:{"Content-Type":V.Xa?V.Xa:V.jA?zF:""},body:V.PA(),pL:I},W||(z.mode=c9()),J
+site-archive-raw\www.tiktok.com\embed\sw.js:1  !function(){"use strict";function e(e,t,r,n){return new(r||(r=Promise))((function(i,o){function a(e){try{s(n.next(e))}catch(e){o(e)}}functio
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:127  Kba=function(a,b,c){function d(f){f&&b.appendChild(typeof f==="string"?a.createTextNode(f):f)}for(let f=1;f<c.length;f++){let g=c[f];!_.na(g
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:246  lh=function(a,b,c="GET",d="",f,g,h,k=!1,l){var m=Bea();if(!m)return null;var n=()=>{(m&&"readyState"in m?m.readyState:0)===4&&b&&_.Xg(b)(m)}
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:247  m.setRequestHeader("Content-Type","application/x-www-form-urlencoded");l&&"onprogress"in m&&(m.onprogress=()=>{l(m.responseText)});if(k&&"se
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:253  Hea=function(a,b){var c=_.Vg("XSRF_FIELD_NAME"),d=_.Vg("XSRF_TOKEN"),f=b.postBody||"",g=b.postParams,h=_.Vg("XSRF_FIELD_NAME"),k;b.headers&&
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:254  g&&b.method!=="POST"&&(Lea=!0,_.Wg(Error("ja")));return f};Jea=function(a,b,c,d){var f=null;switch(b){case "JSON":let g;try{g=c.responseText
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:322  onProgress:m=>{if(d.onProgress)d.onProgress(m)},onError:(m,n)=>{if(d.onError)d.onError(n)},onFetchError:m=>{if(d.onError)d.onError(m)},timeo
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:639  d.get(g));else throw Error("Ya`"+String(d));d=Array.from(c.keys()).find(g=>"content-type"==g.toLowerCase());f=_.ea.FormData&&a instanceof _.
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:867  void 0&&(d.adSignalsInfo.atTrackingManagerAuthorizationStatus=n.adSignalsInfo.atTrackingManagerAuthorizationStatus))}}catch(n){_.Vj(n)}retur
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:880  "Unknown"),cL(c)}if(d)throw d;throw new wL(9,"Unknown error");},FTa=function(a,b){b=ARa(BRa(new GTa,b),a.requestKey);var c=new _.Tk,d=a.ga()
+site-archive-raw\www.youtube.com\s\_\ytembeds\_\js\k=ytembeds.base.en_US.GQbnJvC5IbQ.2021.O\am=AAAAQA\d=1\excm=base,root\br=1\rs=AGKMywG-leOfzYz9vX1uqt3AB6WLmbNDsQ\m=root,base.js:933  3);var t=Number(_.$p(d,14));cL(this.ga);this.o.setInterval(this.ga.getValue());n===401&&f&&(this.mb=f);t&&(this.ea+=t);p===void 0&&(p=this.i
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:518  bs=function(d,L){L=String(L);d.contentType==="application/xhtml+xml"&&(L=L.toLowerCase());return d.createElement(L)};
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:766  d3l=function(d,L){var D=new $xG;UU(d.xhr,"complete",()=>{if(d.xhr.isSuccess()){var c=$g(d.xhr);if(L&&d.xhr.getResponseHeader("Content-Type")
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:807  y8P=function(d){var L=d.W?d.W.getResponseHeader("Content-Type"):null;if(!L)return null;L=L.toLowerCase();return L.startsWith("application/js
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:823  VT=function(d,L,D,c){L["Content-Type"]="application/json+protobuf";L["X-User-Agent"]="grpc-web-javascript/0.1";var l=L.Authorization;if(l&&B
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:1004  "onloadend"in Q?Q.addEventListener("loadend",B,!1):Q.onreadystatechange=B;g.wR("debug_forward_web_query_parameters")&&(d=A8f(d));Q.open(D,d,
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:1019  ju=function(d,L){var D=g.WR("XSRF_FIELD_NAME"),c=g.WR("XSRF_TOKEN"),l=L.postBody||"",E=L.postParams,t=g.WR("XSRF_FIELD_NAME"),h;L.headers&&(
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:1021  IK5=function(d,L,D,c){var l=null;switch(L){case "JSON":let E;try{E=D.responseText}catch(t){throw c=Error("Error reading responseText"),c.par
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:1298  timeout:c.timeout,withCredentials:!0,compress:c.compress};l.headers["Content-Type"]||(l.headers["Content-Type"]="application/json");D="";var
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:1400  c.headers["Content-Type"]="application/json+protobuf";c.postBodyFormat="JSPB";c.postBody=d;g.mN(L,E,"",c);Gu=!1};
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:1511  tT=function(d){var L={"Content-Type":"application/json"};g.WR("EOM_VISITOR_DATA")?L["X-Goog-EOM-Visitor-Id"]=g.WR("EOM_VISITOR_DATA"):g.WR("
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:2179  saS=function(d){var L=navigator.mediaCapabilities;if(!L?.decodingInfo||d.CR==="f")return Promise.resolve();var D={type:d.audio&&d.video?"fil
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:2289  Gml=function(d,L){var D={initDataTypes:["cenc","webm"],audioCapabilities:[],videoCapabilities:[]};if(d.V("html5_enable_vp9_fairplay")&&ta(L)
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:2290  c?E.push({contentType:l,robustness:"SW_SECURE_CRYPTO"}):(g.iT&&g.s4("windows nt")&&!d.V("html5_drm_enable_moho")||E.push({contentType:l,robu
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:2291  w8=function(d,L,D,c){if(!d.AE()){c&&(yB={keySystem:L.keySystem,keySystemAccess:D,qy:JSON.stringify(c)});L.keySystemAccess=D;if(lg(L)){var l=
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:2312  UEP=function(d){navigator.mediaCapabilities?.decodingInfo&&navigator.mediaCapabilities.decodingInfo({type:"media-source",video:{contentType:
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:2808  ll=function(d,L){if(d.policy.Bi)return!1;var D=L.getResponseHeader("content-type"),c=L.l6();d=!c||c<=d.policy.av;return(!L.GR()||!D||D.index
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:3123  p2l=function(d,L,D,c,l=!1){var E=`https://youtubei.googleapis.com/youtubei/${L.iS.innertubeApiVersion}/player`,t=[{name:"Content-Type",value
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:3334  uEP=function(d,L){B5(d,{sdpvrq:1});d.D=performance.now();if(d.j.flavor!=="widevine")d.error("drm.provision",1,`e.flavor;f.${d.j.flavor};l.${
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:3374  if(d.L.V("html5_eme_loader_sync")&&d.videoData.j&&d.videoData.j.W()){var D=d.U.get(L.initData);L=d.D.get(L.initData);if(!D||!L)return;L=D;D=
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:4247  E?E.then(B=>{t.s3["Content-Encoding"]="gzip";t.s3["Content-Type"]="application/binary";t.body=B;t.ff=2;Q()},()=>{Q()}):Q()}}}}isRetryable(d)
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:4287  c[l]);else if(typeof c.keys==="function"&&typeof c.get==="function")for(let E of c.keys())D.set(E,c.get(E));else throw Error("Unknown input 
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:4288  l=g.wB.FormData&&d instanceof g.wB.FormData;!g.xS(V7G,L)||c||l||D.set("Content-Type","application/x-www-form-urlencoded;charset=utf-8");for(
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5111  B,Q);this.j.append(k);this.loaded+=Q;this.loaded<E.length&&this.N_.TR((0,g.p)(),this.loaded)}}getResponseHeader(d){return d==="content-type"
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5138  else this.xhr.l6()?d=!1:(d=this.xhr.getResponseHeader("content-type"),d=d==="audio/mp4"||d==="video/mp4"||d==="video/webm");if(!d)return!1;i
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5181  c.ck,this.U=c.civ):(this.chunkSize=d.W2,this.J=0,this.N=g.de(16),this.U=g.de(16));this.A=new Uint8Array(this.chunkSize);this.N&&this.U&&(thi
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5275  body:g.uK(l,OhB),headers:{"Content-Type":"text/plain",Referer:location.origin}};t=this.V("html5_onesie_media_capabilities");qCB(L,this.video
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5362  TCB(this,",");B5(this,{onkeystatuschange:1});this.status="kc";this.Y9("keystatuseschange",this)}}error(d,L,D,c){this.AE()||(this.Y9("license
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5366  let c=this.mediaKeys.createSession();ta(this.W)?D=tnB(D,this.W.GH):this.W.W()&&(D=McK(D)||new Uint8Array(0));L&&L("genreq");d=c.generateRequ
+site-archive-raw\www.youtube.com\s\player\341562bc\player_embed_es6.vflset\en_US\base.js:5370  19.2999?(D=d.vN,d=d.IP,d>=D&&(d=D*.75),L=(D-d)*.5,D=new Ill(L,D,D-L-d,this)):D=null;break a;case "widevine":D=new vYl(D,this);break a;defaul
+extract-warc-html.mjs:59  const mime = (record.httpHeaders?.headers.get('content-type') || '').toLowerCase();
+handoff.json:21  "script_default_r2_bucket": "golden-wings-robyn-media",
+handoff.json:23  "upload_log": "handoff/upload-log-2026-11-26-110113.txt",

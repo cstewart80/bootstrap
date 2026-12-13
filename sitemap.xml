@@ -1,120 +1,152 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-    <url>
-        <loc>https://www.golden-wings-robyn.com/caleb-blog-preview.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/charter.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/contact.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/credits.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/flight-delay.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-10-documentaries-that-will-inspire-and-transform-you.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-accidental-selfportraits-a-filmmakers-journey-through-time-and-memory.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-bhiff-here-we-come.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-dolly-parton-saint-of-rhinestones-queer-subtext-and-the-cheap-seats.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-from-nickelodeon-to-the-sky-crafting-the-opening-for-golden-wings-documentary.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-golden-wings-an-award-winning-documentary-on-family-legacy-and-aviation.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-golden-wings-fifty-year-flight-path-celebrating-milestones-in-aviations-legacy.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-golden-wings-soars-website-anniversary-celebration-amp-first-look-at-our-new-3-minute-teaser.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-golden-wings-takes-flight-celebrating-wins-at-clown-international-and-independent-shorts-awards.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-i-sued-meta-in-small-claims-court-and-won.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-janice-engel-mentor-documentary.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-jdirector-statement.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-jonah-wrote-this-ws655-mlew4.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-lessons-learned-from-a-virtual-screening-and-from-life.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-life-meets-you-where-you-are.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-making-a-no-budget-documentary.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-swedish-film-awards-winner.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-the-middle-seat-manifesto-a-survivors-guide-nnben-fmabn.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-weight-loss-journey-golden-wings-documentary.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-wrapping-up-the-holidays-and-diving-into-the-wonderful-world-of-mocha-masks-xetef-w45bk.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/journey-zucked-on-christmas-eve-part-1.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/laurels.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/membership.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/mobile-trailer.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/press.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/privacy-policy.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/Saint-Dolly.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/sms-opt-in.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/stewardess-college-1968-video.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/synopsis.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/terms-of-use.html</loc>
-    </url>
-    <url>
-        <loc>https://www.golden-wings-robyn.com/trailer.html</loc>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://golden-wings-robyn.com/</loc></url>
+  <url><loc>https://golden-wings-robyn.com/american-airlines-stewardess-college</loc></url>
+  <url><loc>https://golden-wings-robyn.com/caleb-blog-preview</loc></url>
+  <url><loc>https://golden-wings-robyn.com/charter</loc></url>
+  <url><loc>https://golden-wings-robyn.com/contact</loc></url>
+  <url><loc>https://golden-wings-robyn.com/credits</loc></url>
+  <url><loc>https://golden-wings-robyn.com/in-flight</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-10-documentaries-that-will-inspire-and-transform-you</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-accidental-selfportraits-a-filmmakers-journey-through-time-and-memory</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-bhiff-here-we-come</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-dolly-parton-saint-of-rhinestones-queer-subtext-and-the-cheap-seats</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-from-nickelodeon-to-the-sky-crafting-the-opening-for-golden-wings-documentary</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-golden-wings-an-award-winning-documentary-on-family-legacy-and-aviation</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-golden-wings-fifty-year-flight-path-celebrating-milestones-in-aviations-legacy</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-golden-wings-soars-website-anniversary-celebration-amp-first-look-at-our-new-3-minute-teaser</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-golden-wings-takes-flight-celebrating-wins-at-clown-international-and-independent-shorts-awards</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-i-sued-meta-in-small-claims-court-and-won</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-janice-engel-mentor-documentary</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-jdirector-statement</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-jonah-wrote-this</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-lessons-learned-from-a-virtual-screening-and-from-life</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-life-meets-you-where-you-are</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-making-a-no-budget-documentary</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-saint-dolly-manifest</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-swedish-film-awards-winner</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-the-middle-seat-manifesto-a-survivors-guide</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-weight-loss-journey-golden-wings-documentary</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-wrapping-up-the-holidays-and-diving-into-the-wonderful-world-of-mocha-masks-xetef-w45bk</loc></url>
+  <url><loc>https://golden-wings-robyn.com/journey-zucked-on-christmas-eve-part-1</loc></url>
+  <url><loc>https://golden-wings-robyn.com/laurels</loc></url>
+  <url><loc>https://golden-wings-robyn.com/membership</loc></url>
+  <url><loc>https://golden-wings-robyn.com/mobile-trailer</loc>
+    <video:video>
+      <video:thumbnail_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/5a92c3a9106b8d3533b1ea73bedb7475/thumbnails/thumbnail.jpg?time=12s</video:thumbnail_loc>
+      <video:title>First Look Trailer, Vertical Cut</video:title>
+      <video:description>Watch the vertical edition of the Golden Wings trailer, framed for phones and featuring Robyn Stewart’s life in aviation.</video:description>
+      <video:player_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/5a92c3a9106b8d3533b1ea73bedb7475/iframe?poster=https%3A%2F%2Fcustomer-e46l63ee4ck01nmz.cloudflarestream.com%2F5a92c3a9106b8d3533b1ea73bedb7475%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D12s</video:player_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/people/c-r-smith</loc></url>
+  <url><loc>https://golden-wings-robyn.com/people/caleb-mills-stewart</loc></url>
+  <url><loc>https://golden-wings-robyn.com/people/jay-r-ricks</loc></url>
+  <url><loc>https://golden-wings-robyn.com/people/jock-bethune</loc></url>
+  <url><loc>https://golden-wings-robyn.com/people/lulu-stewart</loc></url>
+  <url><loc>https://golden-wings-robyn.com/people/millie-alford</loc></url>
+  <url><loc>https://golden-wings-robyn.com/people/robyn-stewart</loc></url>
+  <url><loc>https://golden-wings-robyn.com/press</loc></url>
+  <url><loc>https://golden-wings-robyn.com/privacy-policy</loc></url>
+  <url><loc>https://golden-wings-robyn.com/Saint-Dolly</loc></url>
+  <url><loc>https://golden-wings-robyn.com/sms-opt-in</loc></url>
+  <url><loc>https://golden-wings-robyn.com/synopsis</loc></url>
+  <url><loc>https://golden-wings-robyn.com/terms-of-use</loc></url>
+  <url><loc>https://golden-wings-robyn.com/trailer</loc>
+    <video:video>
+      <video:thumbnail_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/1a322a7104ec776c64a660e06b7a9546/thumbnails/thumbnail.jpg?time=12s</video:thumbnail_loc>
+      <video:title>First Look Trailer</video:title>
+      <video:description>The widescreen trailer for Golden Wings: Stewardess to Sky Queen follows Robyn Stewart’s career at American Airlines.</video:description>
+      <video:player_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/1a322a7104ec776c64a660e06b7a9546/iframe?poster=https%3A%2F%2Fcustomer-e46l63ee4ck01nmz.cloudflarestream.com%2F1a322a7104ec776c64a660e06b7a9546%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D12s</video:player_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-eiffel-tower-uncut</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/5dbc32e4.webp</video:thumbnail_loc>
+      <video:title>The Eiffel Tower Ride, Uncut</video:title>
+      <video:description>Watch the full elevator ascent from the original Paris footage, before Caleb edited it into a short film.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/5dbc32e4.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-mallorca-cove</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/8e44ffc7.webp</video:thumbnail_loc>
+      <video:title>A Cove in Mallorca</video:title>
+      <video:description>A quiet stretch of the Mallorca coast, filmed during the summer of 2005.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/8e44ffc7.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-mallorca-restaurant</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/323080e0.webp</video:thumbnail_loc>
+      <video:title>Lunch by the Sea in Mallorca</video:title>
+      <video:description>A home movie from the summer of 2005 captures the view from a seaside restaurant in Mallorca.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/323080e0.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-palma-selection</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/c00e6925.webp</video:thumbnail_loc>
+      <video:title>Palma Film Festival Selection</video:title>
+      <video:description>Confetti marks the selection of Golden Wings for the Palma Film Festival in Spain.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/c00e6925.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-paris-elevator</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/953a5b07.webp</video:thumbnail_loc>
+      <video:title>Paris, Spring 2005</video:title>
+      <video:description>Ride the Eiffel Tower elevator with Caleb Mills Stewart in this edited home movie set to La Marseillaise.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/953a5b07.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-seine-at-night</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/9d2e0bfc.webp</video:thumbnail_loc>
+      <video:title>The Seine at Night</video:title>
+      <video:description>Boats pass beneath the lights of the Eiffel Tower in this nighttime footage from Paris.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/9d2e0bfc.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-sizzle-reel</loc>
+    <video:video>
+      <video:thumbnail_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/f10111ba6c3feb0a34986f06f5467709/thumbnails/thumbnail.jpg?time=25s</video:thumbnail_loc>
+      <video:title>Golden Wings Sizzle Reel</video:title>
+      <video:description>Watch the montage from the Golden Wings homepage with playback controls and the full frame in view.</video:description>
+      <video:player_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/f10111ba6c3feb0a34986f06f5467709/iframe?poster=https%3A%2F%2Fcustomer-e46l63ee4ck01nmz.cloudflarestream.com%2Ff10111ba6c3feb0a34986f06f5467709%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D25s</video:player_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-stewardess-college-1968</loc>
+    <video:video>
+      <video:thumbnail_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/c402d4c38370712bde680e8ca30296a3/thumbnails/thumbnail.jpg?height=720</video:thumbnail_loc>
+      <video:title>American Airlines Stewardess College, 1968 | Golden Wings</video:title>
+      <video:description>An archival segment from Golden Wings on the American Airlines Stewardess College in 1968.</video:description>
+      <video:player_loc>https://customer-e46l63ee4ck01nmz.cloudflarestream.com/c402d4c38370712bde680e8ca30296a3/iframe</video:player_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-three-minute-teaser</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/8009c1dd.webp</video:thumbnail_loc>
+      <video:title>The Three-Minute Teaser</video:title>
+      <video:description>An early look at Golden Wings, shared for the first anniversary of the documentary website.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/8009c1dd.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-virtual-screening-1</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/d215d6e1.webp</video:thumbnail_loc>
+      <video:title>The Virtual Screening, Part 1</video:title>
+      <video:description>The first of two clips from Caleb Mills Stewart’s account of hosting an online screening of Golden Wings.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/d215d6e1.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://golden-wings-robyn.com/watch-virtual-screening-2</loc>
+    <video:video>
+      <video:thumbnail_loc>https://golden-wings-robyn.com/assets/img/journey/video-posters/91b62ff4.webp</video:thumbnail_loc>
+      <video:title>The Virtual Screening, Part 2</video:title>
+      <video:description>The second clip from the virtual screening, featured in Caleb’s story about the challenges of presenting Golden Wings online.</video:description>
+      <video:content_loc>https://golden-wings-robyn.com/assets/video/journey/91b62ff4.mp4</video:content_loc>
+    </video:video>
+  </url>
 </urlset>

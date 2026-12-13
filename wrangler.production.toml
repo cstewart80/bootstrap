@@ -1,3 +1,4 @@
+main = "handoff/contact-worker.mjs"
 name = "golden-wings-robyn"
 account_id = "420ea4be865567f7c91c924caeebb2e0"
 compatibility_date = "2026-11-10"
@@ -9,6 +10,7 @@ routes = [
 ]
 
 [assets]
+binding = "ASSETS"
 directory = "./.wrangler/production-assets"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
